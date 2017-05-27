@@ -8,7 +8,7 @@
 
 
 ## Роутеры 
-* [OpenWRT Chaos Calmer 15.05.1](/openwrt15)
+* [OpenWRT Chaos Calmer](/openwrt15)
 * [Padavan Firmware version?](/padavanXXX) 
 * [Mikrotik](/miktorik)
 
