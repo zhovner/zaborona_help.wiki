@@ -1,5 +1,5 @@
 ## Роутеры 
-* [OpenWRT Chaos Calmer](openwrt15)
+* [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
 * [Padavan Firmware version?](padavanXXX) 
 * [Mikrotik](miktorik)
 
