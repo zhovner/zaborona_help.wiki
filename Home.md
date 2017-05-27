@@ -6,8 +6,8 @@
 Обсудить инструкции и задать вопросы можно в комментариях на [здесь](https://zaborona.help/extra.html).
 Если вы нашли ошибку в настройке серверов, создайте [issue](https://github.com/zhovner/zaborona_help/issues)
 
-**
 
+***
 ## Роутеры 
 * [OpenWRT Chaos Calmer 15.05.1](/openwrt15)
 * [Padavan Firmware version?](/padavanXXX) 
