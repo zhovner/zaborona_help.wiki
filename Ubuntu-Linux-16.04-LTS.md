@@ -51,18 +51,28 @@ sudo apt install openvpn network-manager-openvpn-gnome
 
 Зайти в `системные настройки` и выбрать пункт `Сеть`:  
   
-![](http://i.imgur.com/7wMga9n.png)
+![](http://i.imgur.com/L26i8me.png)
 
 Добавить интерфейс `VPN` и выбрать `Импортировать конфигурацию из файла`:    
 
-![](http://i.imgur.com/LmSRKRP.png)  
+![](http://i.imgur.com/2tZtWnt.png)  
   
-![](http://i.imgur.com/1tmbnYT.png)
+![](http://i.imgur.com/iYOz7Nr.png)
 
 Нажать `Создать` и выбрать скачанный файл `zaborona-help.ovpn`.  
 Далее сохранить конфигурацию без изменений.  
   
-![](http://i.imgur.com/7tX9bkN.png)
+![](http://i.imgur.com/5iFWfqh.png)
+
+VPN подключение создано. Теперь его можно активировать:  
+  
+![](http://i.imgur.com/bJ1LBEB.png)
+
+## Отсос с проглотом 
+
+И дальше сосать хуй, потому что ничего не заработает в вашей убунте ебаной.  
+У меня так и не получилось завести это говно через GUI, так что ебитесь с консольью, пидоры красноглазые.  
+
 
 
 
