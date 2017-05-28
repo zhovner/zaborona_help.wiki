@@ -20,7 +20,7 @@
 * [Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)
 
 ## Мобильные ОС
-* [https://github.com/zhovner/zaborona_help/wiki/Android-4.4]
+* [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
 
 ## Другое
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
