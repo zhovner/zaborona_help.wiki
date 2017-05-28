@@ -10,16 +10,18 @@
 ## Роутеры 
 * [Asus](/zhovner/zaborona_help/wiki/AsusWRT)
 * [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
-* [Padavan Firmware version?](/padavanXXX) 
-* [Mikrotik](/miktorik)
+* [Padavan Firmware version?](https://github.com/zhovner/zaborona_help/wiki/Padavan) 
+* [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
 
 ## Десктопные ОС
-* [Ubuntu Linux 16.04 LTS](/ubuntu16)
-* [MacOS Sierra](/macos)
-* [Windows XP](/windowsxp)
-* [Windows 10](/windows10)
+* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
+* [MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)
+* [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
+* [Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)
 
 ## Мобильные ОС
-* [Android 4.4]
+* [https://github.com/zhovner/zaborona_help/wiki/Android-4.4]
 
+## Другое
+* [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
 
