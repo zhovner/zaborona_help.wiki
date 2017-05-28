@@ -41,5 +41,13 @@ echo "deb http://build.openvpn.net/debian/openvpn/release/2.4 xenial main" > /et
 Теперь можно установить пакет OpenVPN и плагин для Network Manager:
 ```
 sudo apt  update
-sudo apt install openvpn network-manager-openvpn
+sudo apt install openvpn network-manager-openvpn-gnome
 ```
+Чтобы Network Manager инициализировал плагин openvpn необходимо перелогиниться в системе или перезагрузиться.
+
+## Добавление конфигурации Zaborona VPN
+Зайти в `системные настройки` и выбрать пункт `Сеть`:  
+![](http://i.imgur.com/7wMga9n.png)
+
+
+
