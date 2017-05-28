@@ -12,7 +12,7 @@
 
 ## Роутеры 
 * [Asus](/zhovner/zaborona_help/wiki/Asus)
-* [AsusWRT](/zhovner/zaborona_help/wiki/AsusWRT)
+* [AsusWRT-Merlin](/zhovner/zaborona_help/wiki/AsusWRT)
 * [DD-WRT](https://github.com/zhovner/zaborona_help/wiki/DD-WRT) 
 * <s>[OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)</s>
 * <s>[Padavan Firmware version?](https://github.com/zhovner/zaborona_help/wiki/Padavan)</s>
