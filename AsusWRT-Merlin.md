@@ -2,6 +2,9 @@
 
 ***
 
+Эта инструкция относится к роутерам с прошивкой [AsusWRT-Merlin](https://asuswrt.lostrealm.ca/)
+
+***
 
 1. Скачиваем файл настроек VPN [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
 
