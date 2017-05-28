@@ -20,7 +20,9 @@
 
 7. Проматываем страницу вниз и в поле `Пользовательские конфигурации` добавляем строки:
 `pull-filter ignore "ifconfig-ipv6"`
+
 `pull-filter ignore "route-ipv6"`
+
 ![](http://imgur.com/mHa0j7L.jpg)
 
 8. Нажимаем кнопку `Применить`.
