@@ -12,6 +12,7 @@
 * [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
 * [Padavan Firmware version?](https://github.com/zhovner/zaborona_help/wiki/Padavan) 
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
+* [DD WRT](https://github.com/zhovner/zaborona_help/wiki/DD-WRT)
 
 ## Десктопные ОС
 * [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
