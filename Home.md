@@ -11,6 +11,7 @@
 
 
 ## Роутеры 
+* [Asus](/zhovner/zaborona_help/wiki/Asus)
 * [Asus](/zhovner/zaborona_help/wiki/AsusWRT)
 * [DD-WRT](https://github.com/zhovner/zaborona_help/wiki/DD-WRT) 
 * <s>[OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)</s>
