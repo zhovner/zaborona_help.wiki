@@ -9,6 +9,7 @@
 
 ## Роутеры 
 * [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
+* [Asus](/zhovner/zaborona_help/wiki/AsusWRT)
 * [Padavan Firmware version?](/padavanXXX) 
 * [Mikrotik](/miktorik)
 
