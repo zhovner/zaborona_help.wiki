@@ -19,7 +19,7 @@
 
 
 ## Десктопные ОС
-* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS) Необходимы правки ✏️
+* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS) — необходимы правки ✏️
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
 * <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
 * <s>[Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)</s>
@@ -27,7 +27,7 @@
 
 
 ## Мобильные ОС
-* </s>[Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)<s>
+* <s>[Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)</s>
 
 ## Другое
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
