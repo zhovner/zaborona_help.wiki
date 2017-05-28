@@ -19,6 +19,7 @@
 * [MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
 * [Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)
+* [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
 
 ## Мобильные ОС
 * [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
