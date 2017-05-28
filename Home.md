@@ -13,20 +13,21 @@
 ## Роутеры 
 * [Asus](/zhovner/zaborona_help/wiki/AsusWRT)
 * [DD-WRT](https://github.com/zhovner/zaborona_help/wiki/DD-WRT) 
-* [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
-* [Padavan Firmware version?](https://github.com/zhovner/zaborona_help/wiki/Padavan) 
-* [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
+* <s>[OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)</s>
+* <s>[Padavan Firmware version?](https://github.com/zhovner/zaborona_help/wiki/Padavan)</s>
+* <s>[Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)</s>
 
 
 ## Десктопные ОС
-* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
-* [MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)
-* [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
-* [Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)
+* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS) Необходимы правки ✏️
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
+* <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
+* <s>[Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)</s>
+* <s>[Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)</s>
+
 
 ## Мобильные ОС
-* [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
+* </s>[Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)<s>
 
 ## Другое
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
