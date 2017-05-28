@@ -46,8 +46,25 @@ sudo apt install openvpn network-manager-openvpn-gnome
 Чтобы Network Manager инициализировал плагин openvpn необходимо перелогиниться в системе или перезагрузиться.
 
 ## Добавление конфигурации Zaborona VPN
+Скачать файл конфигурации VPN Zaborona https://zaborona.help/zaborona-help.ovpn  
+Сохранить его но не запускать.  
+
 Зайти в `системные настройки` и выбрать пункт `Сеть`:  
+  
 ![](http://i.imgur.com/7wMga9n.png)
+
+Добавить интерфейс `VPN` и выбрать `Импортировать конфигурацию из файла`:    
+
+![](http://i.imgur.com/LmSRKRP.png)  
+  
+![](http://i.imgur.com/1tmbnYT.png)
+
+Нажать `Создать` и выбрать скачанный файл `zaborona-help.ovpn`.  
+Далее сохранить конфигурацию без изменений.  
+  
+![](http://i.imgur.com/7tX9bkN.png)
+
+
 
 
 
