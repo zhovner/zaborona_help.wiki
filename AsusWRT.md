@@ -1,6 +1,9 @@
 Перед настройкой роутера желательно проверить работу сервиса [на компьютере.](https://zaborona.help/windows.html)
 
-1. Скачиваем файл настроек VPN [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)-
+***
+
+
+1. Скачиваем файл настроек VPN [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
 
 2. Заходим в веб-интерфейс роутера. По умолчанию `http://192.168.1.1`  
 ![](https://i.imgur.com/25rNjAK.png)
