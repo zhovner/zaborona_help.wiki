@@ -38,5 +38,5 @@
 
 ![](http://imgur.com/DipFW2X.jpg)
 ![](http://imgur.com/5xZ3HGx.jpg)
-![]http://imgur.com/Oprya8O.jpg)
+![](http://imgur.com/Oprya8O.jpg)
 
