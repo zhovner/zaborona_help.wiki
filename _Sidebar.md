@@ -1,6 +1,6 @@
 ## Важно 
 Прочтите прежде чем редактировать wiki.  
-<span style="color:red">ы↓↓↓↓↓↓↓↓↓↓↓↓</span>  
+⚠️↓↓↓↓↓↓↓↓↓↓↓↓⚠️  
 [Как избежать блокировки аккаунта GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
 
 ***
