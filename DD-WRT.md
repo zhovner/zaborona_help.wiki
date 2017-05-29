@@ -19,6 +19,11 @@
 remote-cert-tls server
 setenv opt ncp-ciphers AES-128-GCM
 ```
+* Если не нужна поддержка IPv6, то сюда же в Additional Config нужно добавить строки:
+```
+pull-filter ignore "ifconfig-ipv6 "
+pull-filter ignore "route-ipv6 "
+```
 * CA Cert:
 ```
 -----BEGIN CERTIFICATE-----
