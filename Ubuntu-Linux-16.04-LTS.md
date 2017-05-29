@@ -68,6 +68,8 @@ VPN подключение создано. Теперь его можно акт
   
 ![](http://i.imgur.com/bJ1LBEB.png)
 
+<!---
+
 ## Отсос с проглотом 
 
 И дальше сосать хуй, потому что ничего не заработает в вашей убунте ебаной.  
@@ -430,7 +432,7 @@ Title: unity-control-center crashed with SIGSEGV in g_closure_invoke()
 UpgradeStatus: No upgrade log present (probably fresh install)
 _MarkForUpload: True
 ```
-
+-->
 
 
 
