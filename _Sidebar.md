@@ -1,6 +1,6 @@
-
-# Важно [Как избежать блокировки GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
 Прочтите прежде чем редактировать wiki.
+# Важно [Как избежать блокировки GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
+
 ***
 
 ### Роутеры 
