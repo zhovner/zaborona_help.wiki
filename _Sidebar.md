@@ -1,11 +1,7 @@
 
 # Важно [Как избежать блокировки GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
-
+Прочтите прежде чем редактировать wiki.
 ***
-
-[Главная страница](https://github.com/zhovner/zaborona_help/wiki)  
-
-## Инструкции по настройке 
 
 ### Роутеры 
 * [AsusWRT](/zhovner/zaborona_help/wiki/AsusWRT)
