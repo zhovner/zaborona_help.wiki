@@ -159,3 +159,5 @@ ipfw nat 4 config log if tun0 reset same_ports deny_in
 ipfw add nat 4 ip from any to any via tun0
 ```
 Если не наворачивали выше ничего запрещающего, то все машины во внутренней сети будут ходить куда надо
+
+Вопросы задавать автору http://immcode.blogspot.ru/2017/05/freebdsm-bhyve-rootiscsihometest-pkg.html
