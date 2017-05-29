@@ -1,5 +1,5 @@
 # Важно
-[Как избежать блокировки GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
+# [Как избежать блокировки GitHub](https://github.com/zhovner/zaborona_help/wiki/Как-избежать-блокировки-github)
 
 ***
 
