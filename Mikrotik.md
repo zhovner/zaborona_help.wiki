@@ -19,16 +19,98 @@
       encoding: AES-128-CBC/SHA1
            mtu: 1500
 
-Через особливості клієнта OpenVPN на Mikrotik, маршрути не отримуються, їх треба добавити руками:
+Через особливості клієнта OpenVPN на Mikrotik, маршрути не отримуються, їх потрібно додати ручками:
+     
+     # Routes IPv4
+     # Yandex network
+     /ip route
+     add dst-address=5.45.192.0/18 gateway=zaborona
+     add dst-address=5.255.192.0/18 gateway=zaborona
+     add dst-address=37.9.64.0/18 gateway=zaborona
+     add dst-address=37.140.128.0/18 gateway=zaborona
+     add dst-address=77.75.152.0/22 gateway=zaborona
+     add dst-address=77.75.159.0/24 gateway=zaborona
+     add dst-address=77.88.0.0/18 gateway=zaborona
+     add dst-address=84.201.128.0/18 gateway=zaborona
+     add dst-address=87.250.224.0/19 gateway=zaborona
+     add dst-address=93.158.128.0/18 gateway=zaborona
+     add dst-address=95.108.128.0/17 gateway=zaborona
+     add dst-address=100.43.64.0/19 gateway=zaborona
+     add dst-address=109.235.160.0/21 gateway=zaborona
+     add dst-address=130.193.32.0/19 gateway=zaborona
+     add dst-address=141.8.128.0/18 gateway=zaborona
+     add dst-address=178.154.128.0/17 gateway=zaborona
+     add dst-address=185.32.185.0/24 gateway=zaborona
+     add dst-address=185.32.186.0/24 gateway=zaborona
+     add dst-address=185.71.76.0/22 gateway=zaborona
+     add dst-address=199.21.96.0/22 gateway=zaborona
+     add dst-address=199.36.240.0/22 gateway=zaborona
+     add dst-address=213.180.192.0/19 gateway=zaborona
+     
+     # Mail.ru network
+     add dst-address=5.61.16.0/21 gateway=zaborona
+     add dst-address=5.61.232.0/21 gateway=zaborona
+     add dst-address=79.137.157.0/24 gateway=zaborona
+     add dst-address=79.137.183.0/24 gateway=zaborona
+     add dst-address=94.100.176.0/20 gateway=zaborona
+     add dst-address=95.163.32.0/19 gateway=zaborona
+     add dst-address=95.163.248.0/21 gateway=zaborona
+     add dst-address=128.140.168.0/21 gateway=zaborona
+     add dst-address=178.22.88.0/21 gateway=zaborona
+     add dst-address=178.237.16.0/20 gateway=zaborona
+     add dst-address=185.5.136.0/22 gateway=zaborona
+     add dst-address=185.16.148.0/22 gateway=zaborona
+     add dst-address=185.16.244.0/22 gateway=zaborona
+     add dst-address=188.93.56.0/21 gateway=zaborona
+     add dst-address=194.186.63.0/24 gateway=zaborona
+     add dst-address=195.211.20.0/22 gateway=zaborona
+     add dst-address=195.211.128.0/22 gateway=zaborona
+     add dst-address=195.218.168.0/24 gateway=zaborona
+     add dst-address=208.87.94.0/24 gateway=zaborona
+     add dst-address=217.20.144.0/20 gateway=zaborona
+     add dst-address=217.69.128.0/20 gateway=zaborona
+     
+     # VK.com network
+     add dst-address=87.240.128.0/18 gateway=zaborona
+     add dst-address=93.186.224.0/20 gateway=zaborona
+     add dst-address=95.142.192.0/20 gateway=zaborona
+     add dst-address=95.213.0.0/18 gateway=zaborona
+     add dst-address=185.29.130.0/24 gateway=zaborona
+     add dst-address=185.32.248.0/22 gateway=zaborona
+     
+     # Kaspersky network
+     add dst-address=77.74.176.0/21 gateway=zaborona
+     add dst-address=91.103.64.0/21 gateway=zaborona
+     add dst-address=93.159.224.0/21 gateway=zaborona
+     add dst-address=185.54.220.0/23 gateway=zaborona
+     add dst-address=185.85.12.0/24 gateway=zaborona
+     add dst-address=185.85.14.0/23 gateway=zaborona
+     
+     # Routes IPv6
+     # Yandex network
+     /ipv6 route
+     add dst-address=2001:678:384::/48 gateway=zaborona
+     add dst-address=2620:10f:d000::/44 gateway=zaborona
+     add dst-address=2a02:6b8::/32 gateway=zaborona
+     add dst-address=2a02:5180::/32 gateway=zaborona
+     
+     # Mail.ru network
+     add dst-address=2a00:1148::/32 gateway=zaborona
+     add dst-address=2a00:a300::/32 gateway=zaborona
+     add dst-address=2a00:b4c0::/32 gateway=zaborona
+     
+     # VK.com network
+     add dst-address=2a00:bdc0::/36 gateway=zaborona
+     add dst-address=2a00:bdc0:e003::/48 gateway=zaborona
+     add dst-address=2a00:bdc0:e004::/46 gateway=zaborona
+     add dst-address=2a00:bdc0:e008::/48 gateway=zaborona
+     add dst-address=2a00:bdc0:f000::/36 gateway=zaborona
+     
+     # Kaspersky network
+     add dst-address=2a03:2480::/33 gateway=zaborona
+(можна просто скопіювати все разом в термінал та не вписувати кожну команду)
 
-    /ip route add dst-address=87.240.128.0/18 gateway=zaborona
-    /ip route add dst-address=93.186.224.0/20 gateway=zaborona
-    /ip route add dst-address=95.142.192.0/20 gateway=zaborona
-    /ip route add dst-address=95.213.0.0/18 gateway=zaborona
-    /ip route add dst-address=185.29.130.0/24 gateway=zaborona
-    /ip route add dst-address=185.32.248.0/22 gateway=zaborona
-
-Список мереж, маршрути на які добавляти брати <https://github.com/zhovner/zaborona_help/blob/master/config/openvpn/ccd/DEFAULT> або <https://github.com/yurnov/firewall_list/blob/master/address-list>.
+Список мереж, маршрути на які додавати, брати тут <https://github.com/zhovner/zaborona_help/blob/master/config/openvpn/ccd/DEFAULT> або тут <https://github.com/yurnov/firewall_list/blob/master/address-list>.
 
 Якщо провайдер блокує відповіді сторонніх DNS (як от Google DNS чи OpenDNS) на заблоковані сайти, то додатково слід прописати маршрути до DNS через VPN:
      /ip route add dst-address=8.8.8.8/32 gateway=zaborona
