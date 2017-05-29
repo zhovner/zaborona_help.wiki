@@ -20,8 +20,9 @@
 
 
 ## Десктопные ОС
-* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS) — необходимы правки ✏️
+* [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
+* [FreeBSD](https://github.com/zhovner/zaborona_help/wiki/FreeBSD)
 * <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
 * <s>[Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)</s>
 * <s>[Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)</s>
