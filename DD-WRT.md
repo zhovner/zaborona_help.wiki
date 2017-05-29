@@ -16,10 +16,8 @@
 * NAT: `Enable`
 * Additional Config:
 ```
-nobind
 remote-cert-tls server
 setenv opt ncp-ciphers AES-128-GCM
-resolv-retry infinite
 ```
 * CA Cert:
 ```
