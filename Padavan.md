@@ -1,8 +1,12 @@
-1. Открываете админку, выбираете **VPN клиент**, включаете тумблер и заполняете как на скриншоте
+1. Открываете админку и выбираете вкладку **WAN**, там же **Протокол IPv6** и выставляете как на сриншоте
+
+![](http://i.imgur.com/nr3M1u0.png)
+
+2. Далее открываете вкладку **VPN клиент**, включаете тумблер, заполняете как на скришноше
 
 ![](http://i.imgur.com/bpnPTUy.png)
 
-2. Нажимаете **Расширенная конфигурация OpenVPN** выделяете все содержимое (Ctrl+A) и копируете код приведенный ниже
+3. Нажимаете **Расширенная конфигурация OpenVPN** выделяете все содержимое (Ctrl+A) и копируете код приведенный ниже
 ```
 # Custom user conf file for OpenVPN client
 # Please add needed params only!
@@ -19,7 +23,7 @@ mute 10
 ```
 ![](http://i.imgur.com/Zuz2yEQ.png)
 
-3. После этого нажимаете сверху **Сертификаты/ключи OpenVPN** в поле **ca.crt (Root CA Certificate)** нужно вбить ключ, копируете и вставляете
+4. После этого нажимаете сверху **Сертификаты/ключи OpenVPN** в поле **ca.crt (Root CA Certificate)** нужно вбить ключ, копируете и вставляете
 ```
 -----BEGIN CERTIFICATE-----
 MIIDOzCCAiOgAwIBAgIJAOZ+WWiLZjjVMA0GCSqGSIb3DQEBCwUAMBgxFjAUBgNV
@@ -42,7 +46,7 @@ DMwC41oj8XJlY2N5ieqhINYCtNOa+9REoJP9fycoNMpcejbF/UeEdZtpCfRHAE7h
 BvStsSqP1Gl9ZeCtmntI
 -----END CERTIFICATE-----
 ```
-4. Далее нужно проделать такие же манипуляции с **client.crt (Client Certificate)**
+5. Далее нужно проделать такие же манипуляции с **client.crt (Client Certificate)**
 ```
 -----BEGIN CERTIFICATE-----
 MIIDWzCCAkOgAwIBAgIBAjANBgkqhkiG9w0BAQsFADAYMRYwFAYDVQQDDA1aYWJv
@@ -65,7 +69,7 @@ CfG+gSIJ8Gg1VfsaX2qKgoBNW5or6RSxdBKCiVgLL3GSITlkrrN0O7VvT8C/qDJs
 pk/mgRCDARL8jLwtaRV0xrDAnSPyuctRpHc6BFJzDKerX7ABCgOOcTUAr8SbbSc=
 -----END CERTIFICATE-----
 ```
-5. И остался **client.key (Client Private Key) - secret:**, по такой же схеме. После этого нажимаете **Применить**.
+6. И остался **client.key (Client Private Key) - secret:**, по такой же схеме. После этого нажимаете **Применить**.
 ```-----BEGIN PRIVATE KEY-----
 MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDREwxkcSBSYfky
 976U4+sAhV9uYs0/73cncbKa2Brim7+Jrjj/7uFCITTVp3XdG6iKmUjUrJABodSJ
@@ -97,7 +101,7 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 ```
 ![](http://i.imgur.com/M6XpeLK.png)
 
-6. Переходите обратно на вкладку **VPN клиент - Настройки** и снизу нажимаете **Применить**.
+7. Переходите обратно на вкладку **VPN клиент - Настройки** и снизу нажимаете **Применить**.
 Чтобы VPN запустился без ошибок, выключаете тумблер VPN, нажимаете **Применить** и проделываете обратно. При успешном подключении, справа от надписи **Удаленный VPN-сервер (IP или DNS-хост):** должно быть написано **Подключено**.
 
 ![](http://i.imgur.com/a7U9J3r.png)
