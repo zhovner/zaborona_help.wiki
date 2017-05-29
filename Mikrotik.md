@@ -51,9 +51,9 @@
 
 Через деякий час (до 20-30 хвилин!!!) з’єднання відбувається:
 
-   10:25:15 ovpn,info zaborona: initializing...
-   10:25:15 ovpn,info zaborona: connecting...
-   10:25:18 ovpn,info zaborona: using encoding - AES-128-CBC/SHA1
-   10:25:19 ovpn,info zaborona: connected
+    10:25:15 ovpn,info zaborona: initializing...
+    10:25:15 ovpn,info zaborona: connecting...
+    10:25:18 ovpn,info zaborona: using encoding - AES-128-CBC/SHA1
+    10:25:19 ovpn,info zaborona: connected
 
  Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
