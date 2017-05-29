@@ -1,14 +1,14 @@
 Перед настройкой роутера сперва убедитесь что у вас прошивка с модулем **OpenVPN**. Если такового нет, тогда вам нужно пересобрать прошивку через [Prometheus](https://4pda.ru/forum/index.php?showtopic=714487)
 ***
-1. Открываете админку  и выбираете вкладку **WAN** → **Протокол IPv6**, выставляете как на сриншоте и нажимаете **Применить**
+1. Открываем админку и выбираем вкладку **WAN** → **Протокол IPv6**, выставляем как на сриншоте и нажимаем **Применить**
 
 ![](http://i.imgur.com/nr3M1u0.png)
 
-2. Далее открываете вкладку **VPN клиент**, включаете тумблер, заполняете как на скришноше
+2. Далее открываем вкладку **VPN клиент**, включаем тумблер, заполняем как на скришноше
 
 ![](http://i.imgur.com/bpnPTUy.png)
 
-3. Нажимаете **Расширенная конфигурация OpenVPN** выделяете все содержимое (Ctrl+A) и копируете код приведенный ниже
+3. Нажимаем **Расширенная конфигурация OpenVPN** выделяем все содержимое (Ctrl+A) и копируем код приведенный ниже
 ```
 # Custom user conf file for OpenVPN client
 # Please add needed params only!
@@ -25,7 +25,7 @@ mute 10
 ```
 ![](http://i.imgur.com/Zuz2yEQ.png)
 
-4. После этого нажимаете сверху **Сертификаты/ключи OpenVPN** в поле **ca.crt (Root CA Certificate)** нужно вбить ключ, копируете и вставляете
+4. После этого нажимаем сверху **Сертификаты/ключи OpenVPN** в поле **ca.crt (Root CA Certificate)** нужно вбить ключ, копируем и вставляем
 ```
 -----BEGIN CERTIFICATE-----
 MIIDOzCCAiOgAwIBAgIJAOZ+WWiLZjjVMA0GCSqGSIb3DQEBCwUAMBgxFjAUBgNV
@@ -71,7 +71,7 @@ CfG+gSIJ8Gg1VfsaX2qKgoBNW5or6RSxdBKCiVgLL3GSITlkrrN0O7VvT8C/qDJs
 pk/mgRCDARL8jLwtaRV0xrDAnSPyuctRpHc6BFJzDKerX7ABCgOOcTUAr8SbbSc=
 -----END CERTIFICATE-----
 ```
-6. И остался **client.key (Client Private Key) - secret:**, по такой же схеме. После этого нажимаете **Применить**.
+6. И остался **client.key (Client Private Key) - secret:**, по такой же схеме. После этого нажимаем **Применить**.
 ```-----BEGIN PRIVATE KEY-----
 MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDREwxkcSBSYfky
 976U4+sAhV9uYs0/73cncbKa2Brim7+Jrjj/7uFCITTVp3XdG6iKmUjUrJABodSJ
@@ -103,9 +103,9 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 ```
 ![](http://i.imgur.com/M6XpeLK.png)
 
-7. Переходите обратно на вкладку **VPN клиент → Настройки** и снизу нажимаете **Применить**.
+7. Переходим обратно на вкладку **VPN клиент → Настройки** и снизу нажимаем **Применить**.
 
-*Чтобы VPN запустился без ошибок, выключаете тумблер VPN, нажимаете **Применить** и проделываете обратно.
+*Чтобы VPN запустился без ошибок, выключаем тумблер VPN, нажимаем **Применить** и проделываем обратно.
 
 При успешном подключении, справа от надписи **Удаленный VPN-сервер (IP или DNS-хост):** должно быть написано **Подключено**.
 
