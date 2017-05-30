@@ -1,6 +1,6 @@
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
 
-     /certificate import file-name=zaborona-help.crt
+     /certificate import file-name=ca.crt
      /certificate import file-name=zaborona-help.crt
      /certificate import file-name=zaborona-help.key 
 
