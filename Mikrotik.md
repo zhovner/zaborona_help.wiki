@@ -28,8 +28,7 @@
      add dst-address=5.255.192.0/18 gateway=zaborona
      add dst-address=37.9.64.0/18 gateway=zaborona
      add dst-address=37.140.128.0/18 gateway=zaborona
-     add dst-address=77.75.152.0/22 gateway=zaborona
-     add dst-address=77.75.159.0/24 gateway=zaborona
+     add dst-address=77.75.152.0/21 gateway=zaborona
      add dst-address=77.88.0.0/18 gateway=zaborona
      add dst-address=84.201.128.0/18 gateway=zaborona
      add dst-address=87.250.224.0/19 gateway=zaborona
