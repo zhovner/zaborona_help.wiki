@@ -9,7 +9,7 @@
 `opkg --force-depends install https://downloads.lede-project.org/releases/packages-17.01/mips_24kc/base/openvpn-openssl_2.4.2-1_mips_24kc.ipk`
 
 
-# Настройка через LuCI:
+# Настройка через LuCI
 
 
 1) заходим в LuCI, переходим в **System->Software**
@@ -60,7 +60,7 @@
 После проделанных действий OpenVPN будет автоматически запускаться и подключаться при включении роутера.
 
 
-# Настройка через командную строку:
+# Настройка через командную строку
 
 
 Описание настройки OpenWRT 15.05.1 через командную строку - у меня как раз такая. Tp-Link TL-WR842ND. 
