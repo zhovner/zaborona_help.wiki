@@ -15,7 +15,7 @@
 * [AsusWRT](/zhovner/zaborona_help/wiki/AsusWRT)
 * [AsusWRT-Merlin](/zhovner/zaborona_help/wiki/AsusWRT-Merlin)
 * [DD-WRT](https://github.com/zhovner/zaborona_help/wiki/DD-WRT) 
-* [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1) — Инструкция не корректна. Необходимы правки ✏️ 
+* [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1) — Инструкция некорректна. Необходимы правки ✏️ 
 * [Padavan](https://github.com/zhovner/zaborona_help/wiki/Padavan)
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
 
