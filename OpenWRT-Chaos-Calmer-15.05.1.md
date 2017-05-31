@@ -8,7 +8,7 @@
 Адрес пакета разный для разных платформ. Пример команды для платформы **ar71xx**:<br>
 `opkg --force-depends install https://downloads.lede-project.org/releases/packages-17.01/mips_24kc/base/openvpn-openssl_2.4.2-1_mips_24kc.ipk`
 
-Итак:
+Настройка через LuCI:
 1) заходим в LuCI, переходим в **System->Software**
 2) устанавливаем два пакета **luci-app-openvpn** и **openvpn-openssl**
 3) обновляем страницу, переходим в **Services->OpenVPN**
@@ -55,3 +55,42 @@
 16) напротив созданной конфигурации жмем **Start**
 
 После проделанных действий OpenVPN будет автоматически запускаться и подключаться при включении роутера.
+
+==============================================================
+==============================================================
+
+Настройка через командную строку:
+
+Описание настройки OpenWRT 15.05.1 через командную строку - у меня как раз такая. Tp-Link TL-WR842ND. 
+Я установил пакет **openvpn-openssl**
+и прописал в командной строке
+
+`openvpn --config /root/zaborona-help.ovpn`
+
+подключился с другого терминала и попробовал попинговать ВК - все получилось
+
+далее я внес изменения в файл **/etc/rc.local**
+
+он у меня стал такого содержания.
+
+`openvpn --config /root/zaborona-help.ovpn &`
+`/etc/iptables.up.rules &`
+`exit 0`
+
+А для того чтобы я мог через NAT использовать этот тунель, я прописал правила **/etc/iptables.up.rules**
+
+`#!/bin/sh`
+
+`sleep 15`
+
+`IP=$(ifconfig tun0| sed -n '2 {s/^.*inet addr:\([0-9.]*\) .*/\1/;p}')`
+
+`iptables -t nat -A POSTROUTING -o tun0 -j SNAT --to-source $IP`
+
+`iptables -I INPUT -i tun0 -j ACCEPT`
+
+`iptables -I FORWARD -i tun0 -j ACCEPT`
+
+`iptables -I OUTPUT -o tun0 -j ACCEPT`
+
+`iptables -I FORWARD -o tun0 -j ACCEPT`
