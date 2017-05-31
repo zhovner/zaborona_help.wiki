@@ -13,3 +13,5 @@
 Можно автоматизировать данный процес такими програмами как `tasker`, но мне хватает `simple script runner` с его возможностью запуска скрипта по ярлыку.
 
 Также нашел более новую и продвинутую версию OpenVPN Client`a: [VPN Client Pro](http://4pda.ru/forum/index.php?showtopic=805019)
+
+Автор инструкции [byxar нa 4PDA](https://4pda.ru/forum/index.php?showtopic=824716&view=findpost&p=61720547)
