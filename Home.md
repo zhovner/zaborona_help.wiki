@@ -30,7 +30,7 @@
 
 
 ## Мобильные ОС
-* <s>[Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)</s>
+* [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
 
 ## Другое
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
