@@ -64,7 +64,13 @@ sudo apt install openvpn network-manager-openvpn-gnome
   
 ![](http://i.imgur.com/5iFWfqh.png)
 
-VPN подключение создано. Теперь его можно активировать:  
+VPN подключение создано.
+
+Для корректной работы (скрин из xfce4):
+
+![](http://storage4.static.itmages.com/i/17/0601/h_1496290955_5877045_cc7f9887f0.png)
+
+Теперь его можно активировать:  
   
 ![](http://i.imgur.com/bJ1LBEB.png)
 
