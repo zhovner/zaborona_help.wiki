@@ -116,7 +116,7 @@ Client: CONNECTED SUCCESS
 # Настройка DNS
 _Похоже DD-WRT не умеет обрабатывать команду `dhcp-option DNS` от OpenVPN-сервера, так что придётся настроить DNS вручную_
 #### Setup > Basic Setup > Network Setup > Network Address Server Settings (DHCP)
-* Static DNS 1: `74.82.42.42`
-* Static DNS 2: `192.168.224.1`
+* Static DNS 1: `77.88.8.8`
+* Static DNS 2: `74.82.42.42`
 * Static DNS 3: `10.0.0.0` (заведомо неправильный адрес несуществующего DNS-сервера, чтобы роутер не подставлял сюда DNS-адрес провайдера)
 * `Apply Settings`
