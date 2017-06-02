@@ -6,7 +6,9 @@
 
 Либо можно через консоль установить пакет **openvpn-2.4.2** на **OpenWRT** из репозитория LEDE: https://downloads.lede-project.org/releases/packages-17.01/ <br>
 Адрес пакета разный для разных платформ. Пример команды для платформы **ar71xx**:<br>
-`opkg --force-depends install https://downloads.lede-project.org/releases/packages-17.01/mips_24kc/base/openvpn-openssl_2.4.2-1_mips_24kc.ipk`
+```
+opkg --force-depends install https://downloads.lede-project.org/releases/packages-17.01/mips_24kc/base/openvpn-openssl_2.4.2-1_mips_24kc.ipk
+```
 
 
 # Настройка через LuCI
