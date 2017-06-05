@@ -34,5 +34,6 @@
 * [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
 
 ## Другое
+* [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
 
