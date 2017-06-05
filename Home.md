@@ -31,8 +31,8 @@
 
 
 ## Мобильные ОС
-* [Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
-* [Скачиваем приложения из Play Маркет](https://github.com/zhovner/zaborona_help/wiki/%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%B5%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D0%B7-Play-%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82)
+* [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
+* [Не скачиваются приложения из Play Маркет](ttps://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
 
 ## Другое
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
