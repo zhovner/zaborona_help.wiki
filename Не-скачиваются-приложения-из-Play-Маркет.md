@@ -2,7 +2,7 @@
 
 ***
 
-Я использую альтернативный клиент [OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn). Тот клиент, что указан в инструкции для Android на главной странице zaborona.help не имеет такой опции.
+Я использую альтернативный клиент [OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn). Клиент который указан в инструкции для Android на главной странице zaborona.help не имеет такой опции.
 
 1. Открываем приложение **OpenVPN for Android** и нажимаем на иконку карандаша рядом с профилем **zaborona-help**
 
