@@ -32,7 +32,7 @@
 
 ## Мобильные ОС
 * [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
-* [Не скачиваются приложения из Play Маркет](ttps://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
+* [Не скачиваются приложения из Play Маркет](https://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
 
 ## Другое
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
