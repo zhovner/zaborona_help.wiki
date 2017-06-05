@@ -1,8 +1,9 @@
-Если вкратце: отключаем работу VPN для нужного приложения в настройках профиля
+Необходимо отключить VPN для нужного приложения в настройках профиля
 
 ***
 
-Если подробно:
+Я использую альтернативный клиент [OpenVPN for Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn). Тот клиент, что указан в инструкции для Android на главной странице zaborona.help не имеет такой опции.
+
 1. Открываем приложение **OpenVPN for Android** и нажимаем на иконку карандаша рядом с профилем **zaborona-help**
 
 ![Open OpenVPN](https://lh3.googleusercontent.com/r-Ri64DfghLMkc7tf-TpJp8y_dUbHFj9LR7lwwmvWmAorF-5GNVPUDfatSSPe5NKrErjD7l2uYMtJOsbRrBPRCwAB4GMbrkQ0vIRfmiQgyct9Vk45Bsv3QmP_p_fG2uYrDUX0XsTnVHHkyNqzGOI0YU-auQBVrrM2K4MN7bWQGcyjLrbVCokFdvWQYPFqgQAbPKCkclHJ6YuKqJWXWU2xUCM_PLZ_0-03nu76AZnJFPdaDPwWpdJb7TQfR6Oft-PElhiY_0baRADKVhalNnYmI7sz8byG145OFZjsFS4KTijmRVrJledD6QEkKkOJ3ymJOXyqa1xLslQkX6C8dYvr9fmWkbqFGYj8RDP8y_ighLa3iUAeMDKr6mbN3Y317jh9tXSsOpkaiORuRnchx8MOrZyHi_LyS9APG-eyd_yQPndzqXJrREIPCVN4qj30phjfAeTqtnzRoaDPi6l5mRv7qe0DlhZBn9-jJT__I6eSEcmr14QKwVV1hpNtDlRIFwm73Fd_Mz_0NXTYFhFSjBvlieQAoJgEqrabwlUd5c-XL0Gr29-mzGlobYO0U6_UPpoGD_nqzbPWp4s5YNkGKWwCpoGe1rgyOj2h55uF6RWaGN2mSCaqgSr=w490-h871-no)
