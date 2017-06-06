@@ -46,6 +46,10 @@ vpn: initializing...
       encoding: AES-128-CBC/SHA1
            mtu: 1500
 
+Не забуваємо налаштувати NAT додавши правило "маскарадінгу"
+
+     /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
+
 Через особливості клієнта OpenVPN на Mikrotik, маршрути не отримуються, їх потрібно додати ручками:
      
      # Routes IPv4
