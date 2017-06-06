@@ -2,7 +2,7 @@
 После установки [OpenVPN](https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe) скопировать файл [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn) в папку C:\Users\\_Ваш Пользователь_\OpenVPN\config либо C:\Program Files\OpenVPN\config.
 Если делался "Импорт конфигурации", то данный пункт можно пропустить.
 
-В "Пуск" -("Все программы") - "Автозагрузка" скопировать  отредактированный ярлык с Рабочего стола, добавив к пути объекта ** --connect zaborona-help.ovpn** (с пробелом перед двумя тире)
+В "Пуск" -("Все программы") - "Автозагрузка" скопировать  отредактированный ярлык с Рабочего стола, добавив к пути объекта  **--connect zaborona-help.ovpn** (с пробелом перед двумя тире)
 
 ![](https://image.prntscr.com/image/b0df31f62a814452a32a3fadf7c03475.png)
 
