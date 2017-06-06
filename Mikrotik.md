@@ -46,10 +46,6 @@ vpn: initializing...
       encoding: AES-128-CBC/SHA1
            mtu: 1500
 
-Не забуваємо налаштувати NAT додавши правило "маскарадінгу"
-
-     /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
-
 Через особливості клієнта OpenVPN на Mikrotik, маршрути не отримуються, їх потрібно додати ручками:
      
      # Routes IPv4
@@ -167,5 +163,9 @@ vpn: initializing...
     10:25:15 ovpn,info zaborona: connecting...
     10:25:18 ovpn,info zaborona: using encoding - AES-128-CBC/SHA1
     10:25:19 ovpn,info zaborona: connected
+
+Не забуваємо налаштувати NAT додавши правило "маскарадінгу"
+
+     /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
 
  Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
