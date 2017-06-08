@@ -9,7 +9,7 @@
 
 ![](https://monosnap.com/file/cFu8sfYg2imLquyOACcXpiDrOCwFRy.png)
 
-2.  Отредактируйте файл `contributrs.md` в своем аккаунте. Это можно сделать в браузере.  
+2.  Отредактируйте файл `contributors.md` в своем аккаунте. Это можно сделать в браузере.  
   
 ![](https://monosnap.com/file/x1itIcD12Hj8vfWHfxsf5QXKevpd2b.png)
 
