@@ -24,7 +24,7 @@ $ sudo apt upgrade
 В репозиториях Ubuntu 16.04 находится устаревшая версия OpenVPN 2.3.  
 Рекомендуется установить актуальную версию OpenVPN 2.4 из [официального репозитория openvpn.net.](https://community.openvpn.net/openvpn/wiki/OpenvpnSoftwareRepos)  
 
-### Добавление репозитория
+#### Добавление репозитория
 Перейти в режим суперпользователя root:  
 ```
 sudo -s
@@ -37,11 +37,17 @@ wget -O - https://swupdate.openvpn.net/repos/repo-public.gpg|apt-key add -
 ```
 echo "deb http://build.openvpn.net/debian/openvpn/release/2.4 xenial main" > /etc/apt/sources.list.d/openvpn-aptrepo.list
 ```
-### Установка пакетов
-Теперь можно установить пакет OpenVPN и плагин для Network Manager:
+#### Установка пакета
+Теперь можно установить пакет OpenVPN :
 ```
-sudo apt  update
-sudo apt install openvpn network-manager-openvpn-gnome
+sudo apt update
+sudo apt install openvpn
+```
+
+## Установка GUI
+Для настройки OpenVPN с помощью графического интерфейса нужно установить плагин для Network Manager:
+```
+sudo apt install network-manager-openvpn-gnome
 ```
 Чтобы Network Manager инициализировал плагин openvpn необходимо перелогиниться в системе или перезагрузиться.
 
