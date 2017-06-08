@@ -22,7 +22,9 @@ vpn: initializing...
 
 
 ***
-
+Связались с саппортом Mikrotik, описали проблему, отправили supout.rif и zaborona-help.ovpn. Ответ пришёл менее чем через сутки. ;)
+> ![](https://uploads.disquscdn.com/images/e8318b47e6d4b8b9f7b241c46eb80bd6cfc7a4db03cd82639e9e76bc65c7ed8a.jpg)
+***
 
 
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
