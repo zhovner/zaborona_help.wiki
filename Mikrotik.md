@@ -28,23 +28,6 @@ vpn: initializing...
 <img src="https://uploads.disquscdn.com/images/e8318b47e6d4b8b9f7b241c46eb80bd6cfc7a4db03cd82639e9e76bc65c7ed8a.jpg">
 </details>
 
-Собственно RC уже доступен https://mikrotik.com/download
-
-<details> 
-<summary>What's new in 6.40rc19 (2017-Jun-07 13:30):</summary>
-<pre><code>What's new in 6.40rc19 (2017-Jun-07 13:30):
-
-*) ike1 - send phase1 delete;
-*) ike2 - added RADIUS attributes "Framed-Pool", "Framed-Ip-Address", "Framed-Ip-Netmask";
-*) ipsec - added "firewall=add-notrack" peer option (CLI only);
-*) l2tp-server - added "one-session-per-host" option;
-*) ovpn - improved performance when receiving too many options;
-*) wireless - fixed registration table "signal-strength" reporting for chains when using nv2;
-</code></pre>
-</details>
-
-Накатываем RC либо ждём релиза
-
 ***
 
 
