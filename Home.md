@@ -36,5 +36,6 @@
 * [Не скачиваются приложения из Play Маркет](https://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
 
 ## Другое
+* [ClearOS 7](https://github.com/zhovner/zaborona_help/wiki/ClearOS-7)
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
