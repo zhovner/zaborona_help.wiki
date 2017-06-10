@@ -18,7 +18,7 @@
 * [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
 * [Padavan](https://github.com/zhovner/zaborona_help/wiki/Padavan)
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
-* [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic) — нужна проверка ❌
+* [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic) — нужна проверка
 
 
 ## Десктопные ОС
