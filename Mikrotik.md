@@ -29,6 +29,8 @@ vpn: initializing...
 <img src="https://uploads.disquscdn.com/images/2853b1532b4780788d7d7b4444f01f3306ac4fbeec12256a61898819246fd3ca.jpg">
 </details>
 
+Отпишу здесь, как только выйдет исправленная версия.
+
 ***
 
 
