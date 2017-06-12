@@ -22,10 +22,11 @@ vpn: initializing...
 
 
 ***
-Связался с саппортом Mikrotik, описал проблему, отправил supout.rif и zaborona-help.ovpn. Ответ пришёл менее чем через сутки. ;)
+Связался с саппортом Mikrotik, описал проблему, отправил supout.rif и zaborona-help.ovpn. Обещали исправить.
 <details> 
-<summary>Hello, v6.40rc19+ will have fix for that, we will release it today.</summary>
-<img src="https://uploads.disquscdn.com/images/e8318b47e6d4b8b9f7b241c46eb80bd6cfc7a4db03cd82639e9e76bc65c7ed8a.jpg">
+<summary>OK, problem confirmed and registered, please, follow the RC change-log for corresponding changes
+</summary>
+<img src="https://uploads.disquscdn.com/images/2853b1532b4780788d7d7b4444f01f3306ac4fbeec12256a61898819246fd3ca.jpg">
 </details>
 
 ***
