@@ -312,12 +312,19 @@ opkg --force-depends install https://downloads.lede-project.org/releases/package
 Для того чтобы не мучатся поиском этих меню можно сразу отредактировать файл конфигурации - `/etc/config/openvpn`
 
 `config openvpn 'OpenVPN_zaborona_help'`
+
 `	option client '1'`
+
 `	option reneg_sec '0'`
+
 `	option verb '3'`
+
 `	option nobind '1'`
+
 `	option remote_cert_tls 'server'`
+
 `	list setenv 'opt ncp-ciphers AES-128-GCM opt block-outside-dns'`
+
 `	option dev 'tun0'`
 `	list remote 'vpn.zaborona.help'`
 `	option proto 'tcp'`
