@@ -309,8 +309,7 @@ opkg --force-depends install https://downloads.lede-project.org/releases/package
 
 После проделанных действий OpenVPN будет автоматически запускаться и подключаться при включении роутера.
 
-Для того чтобы не мучатся поиском этих меню можно сразу отредактировать файл конфигурации - `/etc/config/openvpn`
-
+Для того чтобы не мучатся поиском этих меню можно отредактировать файл конфигурации вручную - `/etc/config/openvpn` добавив в него следующий код :
 ```
 config openvpn 'OpenVPN_zaborona_help'
 
