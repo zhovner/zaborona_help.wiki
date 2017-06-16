@@ -1,0 +1,15 @@
+Для людей которые не разбираются что куда, написал скрипт который полностью автоматически настраивает OpenVPN под vpn.zaborona.help.
+
+## Что сделает скрипт?
+- Установит на компьютер OpenVPN
+- Добавит в OpenVPN конфигурацию vpn.zaborona.help
+- Подключит компьютер к vpn.zaborona.help
+
+## Инструкция:
+- Скачать скрипт - [https://sourceforge.net/projects/autosetup-vpn-zaborona-help/](https://sourceforge.net/projects/autosetup-vpn-zaborona-help/) (нажать на 'Download')
+- Разархивировать скачанный архив
+- Запустить *.cmd файл _(например: setup.zaborona.help.win.ru.cmd)_
+- Радоваться!
+
+### Всем удачи!
+
