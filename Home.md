@@ -25,6 +25,7 @@
 * [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
 * [FreeBSD](https://github.com/zhovner/zaborona_help/wiki/FreeBSD)
+* [Автоматическая настройка vpn.zaborona.help для Windows (Установка\Настройка\Подключение)](https://github.com/zhovner/zaborona_help/wiki/Автоматическая-настройка-vpn.zaborona.help-для-Windows)
 * [Автоматический запуск OpenVPN-подключения в Windows](https://github.com/zhovner/zaborona_help/wiki/Автоматический-запуск-OpenVPN-подключения-в-Windows)
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
 * <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
