@@ -1,5 +1,7 @@
 Перед настройкой роутера сперва убедитесь что у вас прошивка с модулем **OpenVPN**. Если такового нет, тогда вам нужно пересобрать прошивку через [Prometheus](https://4pda.ru/forum/index.php?showtopic=714487)
 ***
+Решение проблемы отключений VPN [Cannot resolve host address: vpn.zaborona.help: Name or service not known](https://github.com/zhovner/zaborona_help/wiki/Решение-проблемы-обрыва-VPN-клиента-%28Padavan%29--RESOLVE%3A-Cannot-resolve-host-address%3A-vpn.zaborona.help%3A-Name-or-service-not-known)
+***
 1. Открываем в браузере админку `192.168.1.1` и выбираем вкладку **WAN** → **Протокол IPv6**, выставляем как на сриншоте и нажимаем **Применить**
 
 _Даже если ваш провайдер не поддерживает IPv6, включение его именно на WAN интерфейсе необходимо так как это включает поддержку ipv6 и для VPN тоже._
