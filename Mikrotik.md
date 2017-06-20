@@ -22,15 +22,7 @@ vpn: initializing...
 
 
 ***
-Связался с саппортом Mikrotik, описал проблему, отправил supout.rif и zaborona-help.ovpn. Обещали исправить.
-<details> 
-<summary>OK, problem confirmed and registered, please, follow the RC change-log for corresponding changes
-</summary>
-<img src="https://uploads.disquscdn.com/images/2853b1532b4780788d7d7b4444f01f3306ac4fbeec12256a61898819246fd3ca.jpg">
-</details>
-
-Отпишу здесь, как только выйдет исправленная версия.
-
+По отзывам пользователей ошибку исправили в прошивке **6.40rc24**.
 ***
 
 
