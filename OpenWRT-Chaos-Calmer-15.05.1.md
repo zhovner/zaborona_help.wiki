@@ -322,6 +322,7 @@ config openvpn 'OpenVPN_zaborona_help'
         list setenv 'opt block-outside-dns'
 	option dev 'tun0'
 	list remote 'vpn.zaborona.help'
+        option remote_random '1'
 	option proto 'tcp'
 	option cipher 'AES-128-CBC'
 	option ca '/etc/config/ca.crt'
@@ -330,6 +331,15 @@ config openvpn 'OpenVPN_zaborona_help'
 	option enabled '1'
 	option tun_ipv6 '1'
 ```
+
+Для работы этого метода в прошивках OpenWRT/LEDE без поддержки IPv6, или с отключенным IPv6 с помощью опций ядра, нужно выполнить следующие комманды подключившись по ssh/telnet к роутеру (настройка через LuCI не поддерживается) :
+
+```
+uci set openvpn.zaborona_help.tun_ipv6='0'
+uci add_list openvpn.zaborona_help.pull_filter='ignore ifconfig-ipv6'
+uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6'
+```
+
 
 # Настройка через командную строку
 
