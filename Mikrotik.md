@@ -56,3 +56,11 @@ vpn: initializing...
      /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
 
  Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
+
+***
+Если после подключения добавляются маршруты по умолчанию (0.0.0.0/0), то вот скрипт для автоматического удаления этих маршрутов:
+     :if ([:len [/ip route find dst-address=0.0.0.0/0 gateway~"192.168."]] > 0) do={
+     /ip route remove [/ip route find dst-address=0.0.0.0/0 gateway~"192.168."]
+     :log info ("Route 0.0.0.0 ovpn deleted");
+     }
+Добавьте его в Scheduler с периодичностью запуска 10 сек.
