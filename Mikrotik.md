@@ -59,8 +59,10 @@ vpn: initializing...
 
 ***
 Если после подключения добавляются маршруты по умолчанию (0.0.0.0/0), то вот скрипт для автоматического удаления этих маршрутов:
+
      :if ([:len [/ip route find dst-address=0.0.0.0/0 gateway~"192.168."]] > 0) do={
      /ip route remove [/ip route find dst-address=0.0.0.0/0 gateway~"192.168."]
      :log info ("Route 0.0.0.0 ovpn deleted");
      }
+
 Добавьте его в Scheduler с периодичностью запуска 10 сек.
