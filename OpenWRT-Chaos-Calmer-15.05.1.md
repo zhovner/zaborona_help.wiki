@@ -318,11 +318,11 @@ config openvpn 'OpenVPN_zaborona_help'
 	option verb '3'
 	option nobind '1'
 	option remote_cert_tls 'server'
-        list setenv 'opt ncp-ciphers AES-128-GCM'
-        list setenv 'opt block-outside-dns'
+	list setenv 'opt ncp-ciphers AES-128-GCM'
+	list setenv 'opt block-outside-dns'
 	option dev 'tun0'
 	list remote 'vpn.zaborona.help'
-        option remote_random '1'
+	option remote_random '1'
 	option proto 'tcp'
 	option cipher 'AES-128-CBC'
 	option ca '/etc/config/ca.crt'
@@ -356,24 +356,28 @@ uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6'
 
 он у меня стал такого содержания.
 
-`openvpn --config /root/zaborona-help.ovpn &`
-`/etc/iptables.up.rules &`
-`exit 0`
+```sh
+openvpn --config /root/zaborona-help.ovpn &
+/etc/iptables.up.rules &
+exit 0
+```
 
 А для того чтобы я мог через NAT использовать этот тунель, я прописал правила **/etc/iptables.up.rules**
 
-`#!/bin/sh`
+```sh
+#!/bin/sh
 
-`sleep 15`
+sleep 15
 
-`IP=$(ifconfig tun0| sed -n '2 {s/^.*inet addr:\([0-9.]*\) .*/\1/;p}')`
+IP=$(ifconfig tun0| sed -n '2 {s/^.*inet addr:\([0-9.]*\) .*/\1/;p}')
 
-`iptables -t nat -A POSTROUTING -o tun0 -j SNAT --to-source $IP`
+iptables -t nat -A POSTROUTING -o tun0 -j SNAT --to-source $IP
 
-`iptables -I INPUT -i tun0 -j ACCEPT`
+iptables -I INPUT -i tun0 -j ACCEPT
 
-`iptables -I FORWARD -i tun0 -j ACCEPT`
+iptables -I FORWARD -i tun0 -j ACCEPT
 
-`iptables -I OUTPUT -o tun0 -j ACCEPT`
+iptables -I OUTPUT -o tun0 -j ACCEPT
 
-`iptables -I FORWARD -o tun0 -j ACCEPT`
+iptables -I FORWARD -o tun0 -j ACCEPT
+```
