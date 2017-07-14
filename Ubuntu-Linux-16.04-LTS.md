@@ -81,6 +81,10 @@ VPN подключение создано.
 
 ![](http://storage4.static.itmages.com/i/17/0601/h_1496290955_5877045_cc7f9887f0.png)
 
+Тоже самое проделываем во вкладке "Параметры IPv6"
+
+![](https://i.imgur.com/LXVp2lI.png)
+
 Теперь его можно активировать:  
   
 ![](http://i.imgur.com/bJ1LBEB.png)
