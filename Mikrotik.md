@@ -66,3 +66,19 @@ vpn: initializing...
      }
 
 Добавьте его в Scheduler с периодичностью запуска 10 сек.
+```
+/system scheduler
+add interval=10s name=schedule_zaborona on-event="/system script run zaborona" \
+    policy=ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon \
+    start-date=jul/16/2017 start-time=12:21:24
+/system script
+add name=zaborona owner=admin policy=\
+    ftp,reboot,read,write,policy,test,password,sniff,sensitive,romon source=" :if
+    \_([:len [/ip route find dst-address=0.0.0.0/0 gateway~\"192.168.\"]] > 0) do
+    ={\r\
+    \n /ip route remove [/ip route find dst-address=0.0.0.0/0 gateway~\"192.168.\
+    \"]\r\
+    \n :log info (\"Route 0.0.0.0 ovpn deleted\");\r\
+    \n }"
+```
+
