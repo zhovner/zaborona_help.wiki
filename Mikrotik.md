@@ -1,6 +1,15 @@
 ***
-По отзывам пользователей проблемы с OpenVPN были справлены в прошивке **v6.40 (2017-Jul-21 08:45)**.  
+По отзывам пользователей проблемы с OpenVPN были справлены в прошивке **v6.40**.  
 Прежде чем сообщить о проблеме, убедитесь, что используете актуальную прошивку.  
+
+```
+What's new in v6.40 (2017-Jul-21 08:45
+*) ovpn - added support for "push-continuation";
+*) ovpn - added support for topology subnet for IP mode;
+*) ovpn - fixed duplicate default gateway presence when receiving extra routes;
+*) ovpn - improved performance when receiving too many options;
+*) quickset - fixed incorrect VPN address value on arm and tilera;
+```
 ***
 
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
