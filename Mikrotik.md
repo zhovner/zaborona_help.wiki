@@ -16,6 +16,16 @@ Author: SolarW
 /interface ovpn-client add name="zaborona" connect-to=vpn.zaborona.help port=1194 add-default-route=no disabled=no certificate=zaborona-help.crt_0 user="none" password="none" cipher=aes128
 /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona```
 ```
+Перед прошивкой этой RC стоит обратить внимание на новую реализацию моста с поддержкой hw-offload и обязательно сделать бэкап конфигурации, в противном случае при откате на 6.40 нужно будет заново настраивать интерфейс master-port.
+
+> **Important note!!! Backup before upgrade!**
+> **RouterOS (v6.40rc36-rc40 and) v6.41rc1+ contains new bridge implementation that supports hardware offloading (hw-offload).**
+> **This update will convert all interface "master-port" configuration into new bridge configuration, and eliminate "master-port" option as such.**
+> **Bridge will handle all Layer2 forwarding and the use of switch-chip (hw-offload) will be automatically turned on based on appropriate conditions.**
+> **The rest of RouterOS Switch specific configuration remains untouched in usual menus for now.**
+> **Please, note that downgrading to previous RouterOS versions will not restore "master-port" configuration, so use backups to restore configuration on downgrade.**
+
+Предпочтительнее дождаться финальной 6.41.
 
 ***
 По отзывам пользователей проблемы с OpenVPN были справлены в прошивке **v6.40**.  
