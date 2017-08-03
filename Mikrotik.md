@@ -1,3 +1,22 @@
+UPDATE 3.08.2017
+
+```
+Author: SolarW 
+
+Добавление лишнего шлюза по умолчанию пофикшено в 6.41rc7.
+*) ovpn-client - fixed incorrect netmask usage for pushed routes;
+Вроде не оно но по факту исправлено.
+Кстати инструкция для микротика упрощается до:
+/tool fetch url="https://zaborona.help/ca.crt" mode=https
+/tool fetch url="https://zaborona.help/zabor..." mode=https
+/tool fetch url="https://zaborona.help/zabor..." mode=https
+/certificate import file-name=ca.crt
+/certificate import file-name=zaborona-help.crt
+/certificate import file-name=zaborona-help.key 
+/interface ovpn-client add name="zaborona" connect-to=vpn.zaborona.help port=1194 add-default-route=no disabled=no certificate=zaborona-help.crt_0 user="none" password="none" cipher=aes128
+/ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona```
+```
+
 ***
 По отзывам пользователей проблемы с OpenVPN были справлены в прошивке **v6.40**.  
 Прежде чем сообщить о проблеме, убедитесь, что используете актуальную прошивку.  
