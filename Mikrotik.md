@@ -22,6 +22,7 @@
            mtu: 1500
 
 Якщо провайдер блокує відповіді сторонніх DNS (як от Google DNS чи OpenDNS) на заблоковані сайти, то додатково слід прописати маршрути до DNS через VPN:
+
      /ip route add dst-address=8.8.8.8/32 gateway=zaborona
      /ip route add dst-address=8.8.4.4/32 gateway=zaborona
 
