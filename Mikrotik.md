@@ -21,13 +21,15 @@
       encoding: AES-128-CBC/SHA1
            mtu: 1500
 
+Не забуваємо налаштувати NAT додавши правило "маскарадінгу"
+
+
+     /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
+
+
 Якщо провайдер блокує відповіді сторонніх DNS (як от Google DNS чи OpenDNS) на заблоковані сайти, то додатково слід прописати маршрути до DNS через VPN:
 
      /ip route add dst-address=8.8.8.8/32 gateway=zaborona
      /ip route add dst-address=8.8.4.4/32 gateway=zaborona
-
-Не забуваємо налаштувати NAT додавши правило "маскарадінгу"
-
-     /ip firewall nat add chain=srcnat action=masquerade out-interface=zaborona
 
  Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
