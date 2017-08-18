@@ -19,6 +19,7 @@
 * [Padavan](https://github.com/zhovner/zaborona_help/wiki/Padavan)
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
 * [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic)
+* [Tomato](https://github.com/zhovner/zaborona_help/wiki/Tomato)
 
 
 ## Десктопные ОС
