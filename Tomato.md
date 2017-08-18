@@ -11,6 +11,7 @@ Protocol — **TCP**
 Server Address/Port — **vpn.zaborona.help**  
 Authorization Mode — **TLS**  
 Create NAT on tunnel — **✔**  
+
 ![](https://i.imgur.com/mVTPuSc.png)  
 
 ### "Advanced"
@@ -18,11 +19,13 @@ Redirect Internet traffic — no
 Ignore Redirect Gateway (route-nopull) — no  
 Accept DNS configuration — **Disabled**  
 Encryption cipher — **AES-128-CBC**  
+
 ![](https://i.imgur.com/3dva0f2.png)  
 
 ### "Keys"
 Certificate Authority
-```-----BEGIN CERTIFICATE-----
+```
+-----BEGIN CERTIFICATE-----
 MIIDOzCCAiOgAwIBAgIJAOZ+WWiLZjjVMA0GCSqGSIb3DQEBCwUAMBgxFjAUBgNV
 BAMMDVphYm9yb25hLmhlbHAwHhcNMTcwNTE5MTk0MzI3WhcNMjcwNTE3MTk0MzI3
 WjAYMRYwFAYDVQQDDA1aYWJvcm9uYS5oZWxwMIIBIjANBgkqhkiG9w0BAQEFAAOC
@@ -41,9 +44,11 @@ BGrXcKAWZvqYjgp3fIDGtxZh0KCaJrPT2jmj3qM+aq8LEhM2mlqpvLVq6FLvUYiU
 /iTdNpVL6Xdd16839G1VatvnZlCoGTc/6iBwbs9+xt7BkCVdY2gb3egB833gAxwv
 DMwC41oj8XJlY2N5ieqhINYCtNOa+9REoJP9fycoNMpcejbF/UeEdZtpCfRHAE7h
 BvStsSqP1Gl9ZeCtmntI
------END CERTIFICATE-----```  
+-----END CERTIFICATE-----
+```  
 Client Certificate  
-```-----BEGIN CERTIFICATE-----
+```
+-----BEGIN CERTIFICATE-----
 MIIDWzCCAkOgAwIBAgIBAjANBgkqhkiG9w0BAQsFADAYMRYwFAYDVQQDDA1aYWJv
 cm9uYS5oZWxwMB4XDTE3MDUxOTE5NDQxMloXDTI3MDUxNzE5NDQxMlowETEPMA0G
 A1UEAwwGcHVibGljMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0RMM
@@ -62,9 +67,11 @@ UoALMD1bSzDBqA69GrSDTMsYvVU3QvNmUgBvPHjXqqj9ZT287KxYzRPWNY9m8IBA
 4T8Q3zJFOtKZH0gijoMUWI10fnwU1olkt5d28ldRC2EYuE+Gdm8jAZDvfQ4XwkvD
 CfG+gSIJ8Gg1VfsaX2qKgoBNW5or6RSxdBKCiVgLL3GSITlkrrN0O7VvT8C/qDJs
 pk/mgRCDARL8jLwtaRV0xrDAnSPyuctRpHc6BFJzDKerX7ABCgOOcTUAr8SbbSc=
------END CERTIFICATE-----```  
+-----END CERTIFICATE-----
+```  
 Client Key  
-```-----BEGIN PRIVATE KEY-----
+```
+-----BEGIN PRIVATE KEY-----
 MIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDREwxkcSBSYfky
 976U4+sAhV9uYs0/73cncbKa2Brim7+Jrjj/7uFCITTVp3XdG6iKmUjUrJABodSJ
 iHZgpfor5lNDAdZhcFdWxuZBWOp+1I6VqRZJZbSBmr2pXwNvFrWE/nUpN2Px8+Ta
@@ -91,6 +98,8 @@ GIJauL943ASPq7g2YEz0iWw3t0noFO2iVLWgQu6R7QKBgQCp9SedsiPJXQADFVln
 7j5yLj7qBdATuZHbqfCt4CI7GO+5kjtNqFdZAZphP+gFJe49srS17WPLEFYpQpix
 T77eOw4U3iIgoJoxn545CkMdH4H0lsQhfBOTqFJ8rdAzLTAa4pzgAOvLMsZWxM32
 c+bjFxzMVzfVFOx30yZN8YbX6Q==
------END PRIVATE KEY-----```  
+-----END PRIVATE KEY-----
+```  
+
 ![](https://i.imgur.com/GLpGTve.png)
 
