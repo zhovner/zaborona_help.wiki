@@ -1,10 +1,10 @@
-1. Включаем IPv6 — "**Basic**" —> "**IPv6**" —> "**IPv6 Service Type**" —> "**6rd from DHCPv4**"  
+### 1. Включаем IPv6 — "**Basic**" —> "**IPv6**" —> "**IPv6 Service Type**" —> "**6rd from DHCPv4**"  
 ![](https://i.imgur.com/hWSiZ1Z.png)  
 **Примечание :** если IPv6 вам не нужно, то смотри пункт №3.
 
 2. Переходим в пункт настройки OpenVPN Client — "**VPN Tunneling**" —> "**OpenVPN Client**"
 
-# "Basic"
+"**Basic**"
 Start with WAN — **✔**  
 Interface Type — **TUN**  
 Protocol — **TCP**  
@@ -14,7 +14,7 @@ Create NAT on tunnel — **✔**
 
 ![](https://i.imgur.com/mVTPuSc.png)  
 
-# "Advanced"
+"**Advanced**"
 Redirect Internet traffic — no  
 Ignore Redirect Gateway (route-nopull) — no  
 Accept DNS configuration — **Disabled**  
@@ -22,7 +22,7 @@ Encryption cipher — **AES-128-CBC**
 
 ![](https://i.imgur.com/52tWLOS.png)  
 
-# "Keys"
+"**Keys**"
 Certificate Authority
 ```
 -----BEGIN CERTIFICATE-----
