@@ -1,4 +1,4 @@
-### 1. Включаем IPv6 — "**Basic**" —> "**IPv6**" —> "**IPv6 Service Type**" —> "**6rd from DHCPv4**"  
+1. Включаем IPv6 — "**Basic**" —> "**IPv6**" —> "**IPv6 Service Type**" —> "**6rd from DHCPv4**"  
 ![](https://i.imgur.com/hWSiZ1Z.png)  
 **Примечание :** если IPv6 вам не нужно, то смотри пункт №3.
 
