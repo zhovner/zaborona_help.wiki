@@ -31,7 +31,7 @@
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
 * <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
 * <s>[Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)</s>
-* <s>[OpenVPNPortable]https://drive.google.com/open?id=0BzW47MLmwymyZVJBUXVVRzhuZkk</s> — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help. Маленький глюк, при запуске сворачивается в трей и не подключается. Нужно нажать в трее красный значок OpenVPN, откроется окно и соединения начнет запускаться.
+* [OpenVPNPortable](https://drive.google.com/open?id=0BzW47MLmwymyZVJBUXVVRzhuZkk) — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help. Маленький глюк, при запуске сворачивается в трей и не подключается. Нужно нажать в трее красный значок OpenVPN, откроется окно и соединения начнет запускаться.
 
 ## Мобильные ОС
 * [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
