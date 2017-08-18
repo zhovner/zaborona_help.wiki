@@ -20,7 +20,7 @@ Ignore Redirect Gateway (route-nopull) — no
 Accept DNS configuration — **Disabled**  
 Encryption cipher — **AES-128-CBC**  
 
-![](https://i.imgur.com/3dva0f2.png)  
+![](https://i.imgur.com/52tWLOS.png)  
 
 ### "Keys"
 Certificate Authority
@@ -103,4 +103,33 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 
 ![](https://i.imgur.com/GLpGTve.png)
 
-Затем можно нажимать кнопку — **Start Now** и происходить соединение. Через десяток секунд можно проверять заблокированные сайты. 
+Затем можно нажимать кнопку — **Start Now** и происходить соединение. Через десяток секунд можно проверять заблокированные сайты.  
+
+3. Можно отказаться от использования IPv6. Для этого нужно не выполнять пункт №1 и добавить в "**Advanced**" —>  "**Custom Configuration**" :
+```
+pull-filter ignore "ifconfig-ipv6"
+pull-filter ignore "route-ipv6"
+```  
+![](https://i.imgur.com/3dva0f2.png)
+
+
+### ВНИМАНИЕ!!! В "**Custom Configuration**" нельзя добавлять лишние символы. Например символы комментариев. Это приводит к тому, что соединение есть, но сайты не открываются. Пример неправильного вставки команд :
+```
+##############################################
+# Zaborona VPN                               #
+# http://zaborona.help                       #
+##############################################
+
+nobind
+client
+
+# Remote server here
+remote vpn.zaborona.help
+
+remote-cert-tls server
+cipher AES-128-CBC
+setenv opt ncp-ciphers AES-128-GCM
+setenv opt block-outside-dns
+dev tun
+proto tcp
+```
