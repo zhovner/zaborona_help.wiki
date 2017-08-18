@@ -101,7 +101,7 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 -----END PRIVATE KEY-----
 ```  
 
-![](https://i.imgur.com/GLpGTve.png)
+![](https://i.imgur.com/cdcyV1p.png)
 
 Затем можно нажимать кнопку — **Start Now** и происходить соединение. Через десяток секунд можно проверять заблокированные сайты.  
 
