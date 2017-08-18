@@ -105,7 +105,7 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 
 Затем можно нажимать кнопку — **Start Now** и происходить соединение. Через десяток секунд можно проверять заблокированные сайты.  
 
-3. Можно отказаться от использования IPv6. Для этого нужно не выполнять пункт №1 и добавить в "**Advanced**" —>  "**Custom Configuration**" :
+3. Можно отказаться от использования IPv6. Для этого не нужно выполнять пункт №1 и добавить в "**Advanced**" —>  "**Custom Configuration**" :
 ```
 pull-filter ignore "ifconfig-ipv6"
 pull-filter ignore "route-ipv6"
