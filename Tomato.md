@@ -19,6 +19,7 @@ Redirect Internet traffic — no
 Ignore Redirect Gateway (route-nopull) — no  
 Accept DNS configuration — **Disabled**  
 Encryption cipher — **AES-128-CBC**  
+Compression — **Disabled**  
 
 ![](https://i.imgur.com/52tWLOS.png)  
 
