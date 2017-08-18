@@ -4,9 +4,7 @@
 
 2. Переходим в пункт настройки OpenVPN Client — "**VPN Tunneling**" —> "**OpenVPN Client**"
 
-"Basic
-***
-"
+### "Basic"
 Start with WAN — ✔
 Interface Type — TUN
  Protocol — TCP
