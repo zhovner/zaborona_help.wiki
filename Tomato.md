@@ -112,6 +112,7 @@ pull-filter ignore "ifconfig-ipv6"
 pull-filter ignore "route-ipv6"
 ```  
 **Примечание** — pull-filter поддерживается начиная с версии 2.4   
+
 ![](https://i.imgur.com/3dva0f2.png)  
 
 ![](https://i.imgur.com/2PpYO7C.png)  
