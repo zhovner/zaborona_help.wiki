@@ -111,7 +111,7 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 pull-filter ignore "ifconfig-ipv6"
 pull-filter ignore "route-ipv6"
 ```  
-**Примечание** — pull-filter поддерживается начиная с версии 2.4   
+**Примечание** — pull-filter поддерживается начиная с версии OpenVPN 2.4   
 
 ![](https://i.imgur.com/3dva0f2.png)  
 
