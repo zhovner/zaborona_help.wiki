@@ -23,7 +23,7 @@
 * <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
 * <s>[Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)</s>
 * <s>[Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)</s>
-
+* [OpenVPNPortable](https://drive.google.com/open?id=0BzW47MLmwymyaURDQU1PT2ZDWEE)
 
 ## Мобильные ОС
 * [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
