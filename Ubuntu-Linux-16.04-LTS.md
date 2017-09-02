@@ -99,5 +99,8 @@ VPN подключение создано.
 5. Выберите "Zaborona-help".
 6. Нажмите "Сохранить". 
 
+## Проблемы
 
+Если соединение к заблокированным ресурсам сбрасывается(сайт перестаёт грузиться) или имеется [подобная проблема](https://github.com/zhovner/zaborona_help/issues/52), отключите dnsmasq и перезагрузите NetworkManager:
 
+```sudo sed -i '/dns=dnsmasq/c\#dns=dnsmasq' /etc/NetworkManager/NetworkManager.conf && sudo service network-manager restart```
