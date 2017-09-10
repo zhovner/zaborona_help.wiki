@@ -29,6 +29,7 @@
 * [Автоматическая настройка vpn.zaborona.help _(скрипт)_ для Windows (Установка\Настройка\Подключение)](https://github.com/zhovner/zaborona_help/wiki/Автоматическая-настройка-vpn.zaborona.help-для-Windows)
 * [Автоматический запуск OpenVPN-подключения в Windows](https://github.com/zhovner/zaborona_help/wiki/Автоматический-запуск-OpenVPN-подключения-в-Windows)
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
+* [ClearOS 7](https://github.com/zhovner/zaborona_help/wiki/ClearOS-7)
 * [OpenVPNPortable](https://drive.google.com/open?id=0BzW47MLmwymyaURDQU1PT2ZDWEE) — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help.
 
 ## Мобильные ОС
@@ -36,7 +37,8 @@
 * [Не скачиваются приложения из Play Маркет](https://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
 
 ## Другое
-* [ClearOS 7](https://github.com/zhovner/zaborona_help/wiki/ClearOS-7)
+* [Конфигурация без IPv6](https://github.com/zhovner/zaborona_help/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D0%B5%D0%B7-IPv6) — для тех у кого возникает ошибка `netsh command failed`
+
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
 * [Игонрировать выдаваемые DNS сервера (полезно для корпоративных сетей)](https://github.com/zhovner/zaborona_help/wiki/Ignore-DNS-Server)
