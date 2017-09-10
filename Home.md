@@ -29,8 +29,6 @@
 * [Автоматическая настройка vpn.zaborona.help _(скрипт)_ для Windows (Установка\Настройка\Подключение)](https://github.com/zhovner/zaborona_help/wiki/Автоматическая-настройка-vpn.zaborona.help-для-Windows)
 * [Автоматический запуск OpenVPN-подключения в Windows](https://github.com/zhovner/zaborona_help/wiki/Автоматический-запуск-OpenVPN-подключения-в-Windows)
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
-* <s>[MacOS Sierra](https://github.com/zhovner/zaborona_help/wiki/MacOS-Sierra-10.12)</s>
-* <s>[Windows 10](https://github.com/zhovner/zaborona_help/wiki/Windows-10)</s>
 * [OpenVPNPortable](https://drive.google.com/open?id=0BzW47MLmwymyaURDQU1PT2ZDWEE) — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help.
 
 ## Мобильные ОС
