@@ -1,7 +1,3 @@
-```` НЕ РАБОТАЕТ ```
-
-```РАБОТАЕТ ```
-
 1. Включаем IPv6 — "**Basic**" —> "**IPv6**" —> "**IPv6 Service Type**" —> "**6rd from DHCPv4**"  
 ![](https://i.imgur.com/hWSiZ1Z.png)  
 
