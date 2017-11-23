@@ -32,5 +32,6 @@
 ## Другое
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
+* [Обход блокировки с использованием proxy.pac](https://github.com/zhovner/zaborona_help/wiki/Настройка-доступа-через-файл-автоматических-настроек-proxy.pac)
 
 
