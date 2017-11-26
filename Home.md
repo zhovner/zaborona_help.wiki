@@ -20,6 +20,7 @@
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
 * [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic)
 * [Tomato](https://github.com/zhovner/zaborona_help/wiki/Tomato)
+* [OpenWRT LEDE (TP-Link only)](https://github.com/zhovner/zaborona_help/wiki/OpenWRT-LEDE-(TP-Link-only))
 
 
 ## Десктопные ОС
