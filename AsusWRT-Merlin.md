@@ -38,3 +38,6 @@
 ![](http://imgur.com/5xZ3HGx.jpg)
 ![](http://imgur.com/Oprya8O.jpg)
 
+11. Заходим на страницу 'Локальная сеть' - 'DHCP-сервер' и прописываем настройки серверов DNS, как указано на картинке:
+![](http://www.imageup.ru/img2/2961056/dns.jpg)
+
