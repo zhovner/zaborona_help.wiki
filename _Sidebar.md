@@ -15,6 +15,7 @@
 * [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic)
 * [Tomato](https://github.com/zhovner/zaborona_help/wiki/Tomato)
 * [OpenWRT LEDE (TP-Link only)](https://github.com/zhovner/zaborona_help/wiki/OpenWRT-LEDE-(TP-Link-only))
+* [Ubiquiti EdgeRouters](https://github.com/zhovner/zaborona_help/wiki/Ubiquiti-EdgeRouters)
 
 ## Десктопные ОС
 * [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
