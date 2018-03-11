@@ -25,6 +25,7 @@
 
 
 ## Десктопные ОС
+* [Ubuntu 17.10](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-17.10)
 * [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
 * [FreeBSD](https://github.com/zhovner/zaborona_help/wiki/FreeBSD)
