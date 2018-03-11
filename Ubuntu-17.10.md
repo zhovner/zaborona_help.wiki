@@ -44,7 +44,7 @@ OpenVPN 2.4.3 x86_64-pc-linux-gnu...
 
 ### Добавление конфигурации zaborona.help
 1) Скачать файл конфигурации https://zaborona.help/zaborona-help.ovpn  
-Сохранить его но не запускать.
+Сохранить его, но не запускать.
 2) Переходим в настройки VPN соедиления:
 
 ![](https://cdn.pbrd.co/images/HbkqlIK.png)
