@@ -33,6 +33,10 @@ _если вы используете другую рабочую среду, м
 ```
 $ sudo apt install network-manager-openvpn
 ```
+_перезапускаем сервис менеджера сетевых соединений_
+```
+$ sudo systemctl restart network-manager
+```
 
 ### Проверяем, что openvpn клиент установился корректно:
 ```
