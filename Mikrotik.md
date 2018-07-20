@@ -32,4 +32,9 @@
      /ip route add dst-address=74.82.42.42/32 gateway=zaborona
      /ip route add dst-address=77.88.8.8/32 gateway=zaborona
 
+або
+
+     /ip route add dst-address=8.8.8.8/32 gateway=zaborona
+     /ip route add dst-address=8.8.4.4/32 gateway=zaborona
+
  Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
