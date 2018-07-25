@@ -326,7 +326,7 @@ config openvpn 'OpenVPN_zaborona_help'
 	option proto 'tcp'
 	option cipher 'AES-128-CBC'
 	option ca '/etc/config/ca.crt'
-	option cert '/etc/config/zaborona-help.crt
+	option cert '/etc/config/zaborona-help.crt'
 	option key '/etc/config/zaborona-help.key'
 	option enabled '1'
 	option tun_ipv6 '1'
