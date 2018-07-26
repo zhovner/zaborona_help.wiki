@@ -6,7 +6,7 @@ C:\Windows\system32\netsh.exe interface ipv6 set address interface=6 2a00:1838:3
 ERROR: netsh command failed: returned error code 1
 ```
 
-Если вы используете Windows, запустите [автоматическое средство исправления неполадок с IPv6](https://go.microsoft.com/?linkid=9732985), и следуйте дальшейшим указаниям.
+Если вы используете **Windows**, запустите [автоматическое средство исправления неполадок с IPv6](https://go.microsoft.com/?linkid=9732985), и следуйте дальшейшим указаниям.
 
 ### Профиль настройки VPN без IPv6
 Если решить проблему не удалось, можно попробовать профиль конфигурации с отключенным IPv6:
