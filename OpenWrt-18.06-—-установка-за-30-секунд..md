@@ -1,6 +1,6 @@
 Приведу свой вариант установки из термина с помощью [UCI](https://wiki.openwrt.org/ru/doc/uci), без использования WEB интерфейс.
 
-Пожалуйста перед копированием и вводе команд в терминале ознакомьтесь пожалуйста с комментариями в коде и по необходимости внесите в него изменения (WAN6).
+Пожалуйста перед копированием и вводе команд в терминале ознакомьтесь пожалуйста с комментариями в коде и по необходимости внесите в него изменения (WAN6). Я тестировал на сборке без поддержки IPv6, но на обычной сборке с IPv6 тоже должно работать. По необходимости отредактируйте команды. 
 
 ```bash
 opkg update
@@ -39,10 +39,10 @@ uci set openvpn.zaborona_help.ca='/etc/openvpn/ca.crt'
 uci set openvpn.zaborona_help.cert='/etc/openvpn/zaborona-help.crt'
 uci set openvpn.zaborona_help.key='/etc/openvpn/zaborona-help.key'
 uci set openvpn.zaborona_help.enabled='1'
-uci set openvpn.zaborona_help.tun_ipv6='0'
+uci set openvpn.zaborona_help.tun_ipv6='0' #отключил поддержку IPv6
 uci set openvpn.zaborona_help.auth_nocache='1'
-uci set openvpn.zaborona_help.pull_filter='ignore ifconfig-ipv6'
-uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6'
+uci set openvpn.zaborona_help.pull_filter='ignore ifconfig-ipv6' #отключил поддержку IPv6
+uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6' #отключил поддержку IPv6
 
 uci commit openvpn
 
