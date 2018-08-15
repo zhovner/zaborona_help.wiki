@@ -44,8 +44,8 @@ uci set openvpn.zaborona_help.pull_filter='ignore ifconfig-ipv6' #отключи
 uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6' #отключил поддержку IPv6
 
 uci commit openvpn
-
-uci set firewall.@zone[1].network='wan zaborona_help' #обратить внимание если есть pppoe и wan6 интерфейс, то будет 'wan6 pppoe wan zaborona_help'.
+# Обратить внимание если есть pppoe и wan6 интерфейс, то будет 'wan6 pppoe wan zaborona_help'.
+uci set firewall.@zone[1].network='wan zaborona_help' 
 uci commit firewall
 
 /etc/init.d/openvpn enable
