@@ -1,6 +1,6 @@
 Приведу свой вариант установки из терминала с помощью [UCI](https://wiki.openwrt.org/ru/doc/uci), без использования WEB интерфейса.
 
-Пожалуйста, перед копированием и вводе команд в терминале ознакомьтесь с комментариями в коде и, по необходимости, внесите в него изменения (WAN6). Я тестировал на сборке без поддержки IPv6, но на обычной сборке с IPv6 тоже должно работать. 
+Пожалуйста, перед копированием и вводе команд в терминале ознакомьтесь с комментариями в коде и, по необходимости, внесите в него изменения (PPPoE/WAN6). Я тестировал на сборке без поддержки IPv6, но на обычной сборке с IPv6 тоже должно работать. 
 
 ```bash
 opkg update
@@ -45,7 +45,7 @@ uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6' #отключ
 
 uci commit openvpn
 
-uci set firewall.@zone[1].network='wan zaborona_help' #обратить внимание если есть wan6 интерфейс, то будет 'wan wan6 zaborona_help'.
+uci set firewall.@zone[1].network='wan zaborona_help' #обратить внимание если есть pppoe и wan6 интерфейс, то будет 'wan6 pppoe wan zaborona_help'.
 uci commit firewall
 
 /etc/init.d/openvpn enable
