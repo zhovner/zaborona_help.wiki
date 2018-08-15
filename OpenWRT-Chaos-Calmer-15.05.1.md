@@ -318,8 +318,8 @@ config openvpn 'OpenVPN_zaborona_help'
 	option verb '3'
 	option nobind '1'
 	option remote_cert_tls 'server'
-	list setenv 'opt ncp-ciphers AES-128-GCM'
-	list setenv 'opt block-outside-dns'
+	# list setenv 'opt ncp-ciphers AES-128-GCM' # Можно удалить.
+	# list setenv 'opt block-outside-dns' # Параметр для Windows клиентов, можно удалить
 	option dev 'tun0'
 	list remote 'vpn.zaborona.help'
 	option remote_random '1'
@@ -335,9 +335,10 @@ config openvpn 'OpenVPN_zaborona_help'
 Для работы этого метода в прошивках OpenWRT/LEDE без поддержки IPv6, или с отключенным IPv6 с помощью опций ядра, нужно выполнить следующие команды подключившись по ssh к роутеру (настройка через LuCI пока не поддерживается) :
 
 ```
-uci set openvpn.zaborona_help.tun_ipv6='0'
-uci add_list openvpn.zaborona_help.pull_filter='ignore ifconfig-ipv6'
-uci add_list openvpn.zaborona_help.pull_filter='ignore route-ipv6'
+uci set openvpn.OpenVPN_zaborona_help.tun_ipv6='0'
+uci set openvpn.OpenVPN_zaborona_help.pull_filter='ignore ifconfig-ipv6'
+uci add_list openvpn.OpenVPN_zaborona_help.pull_filter='ignore route-ipv6'
+uci commit openvpn
 ```
 
 
