@@ -332,7 +332,7 @@ config openvpn 'OpenVPN_zaborona_help'
 	option tun_ipv6 '1'
 ```
 
-Для работы этого метода в прошивках OpenWRT/LEDE без поддержки IPv6, или с отключенным IPv6 с помощью опций ядра, нужно выполнить следующие команды подключившись по ssh к роутеру (настройка через LuCI пока не поддерживается) :
+Начиная с версии OpenVPN **2.4** (OpenWRT не ниже 17.xx, у Chaos Calmer — OpenVPN 2.**3**.6-5) можно отключить получение IPv6.
 
 ```
 uci set openvpn.OpenVPN_zaborona_help.tun_ipv6='0'
