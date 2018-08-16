@@ -1,5 +1,3 @@
-Данная инструкция написана для Ubuntu 16.04, но эти шаги работают также и для последующих релизов Ubuntu (вплоть до 18.04).
-
 #### Узнать версию Ubuntu
 ```
 $ lsb_release -a
@@ -23,9 +21,6 @@ $ sudo apt upgrade
 ## Установка OpenVPN 
 В репозиториях Ubuntu 16.04 находится устаревшая версия OpenVPN 2.3.  
 Рекомендуется установить актуальную версию OpenVPN 2.4 из [официального репозитория openvpn.net.](https://community.openvpn.net/openvpn/wiki/OpenvpnSoftwareRepos)
-
-В более новых релизах Ubuntu можно устанавливать `openvpn`,`network-manager-openvpn` и `network-manager-openvpn-gnome` сразу из репозиториев Ubuntu.
-
 
 #### Добавление репозитория
 Перейти в режим суперпользователя root:  
@@ -107,5 +102,3 @@ VPN подключение создано.
 Если соединение к заблокированным ресурсам сбрасывается(сайт перестаёт грузиться) или имеется [подобная проблема](https://github.com/zhovner/zaborona_help/issues/52), отключите dnsmasq и перезагрузите NetworkManager:
 
 ```sudo sed -i '/dns=dnsmasq/c\#dns=dnsmasq' /etc/NetworkManager/NetworkManager.conf && sudo service network-manager restart```
-
-Если только часть заблокированных сайтов открывается, а другая (в частности Яндекс и Mail.Ru) нет, то попробуйте вручную прописать DNS сервера в настройках вашего VPN подключения: `74.82.42.42, 77.88.8.8`. (см. https://medium.com/@zaborona/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC-%D1%81-yandex-ua-%D0%B8-mail-ru-a954cae5156c)
