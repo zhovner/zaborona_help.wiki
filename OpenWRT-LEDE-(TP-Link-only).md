@@ -56,24 +56,24 @@
 ***
 **2. Заходим по новому адресу [http://192.168.1.1](http://192.168.1.1). Стандартный логин - root, пароль - пустое поле.**
 ***
-**3. Теперь нужно положить конфиг в корень. Качаем с [официального сайта](https://winscp.net/eng/download.php) програмку WinSCP - можно портативную. Запускаем программу, выбираем протокол SCP и прописываем адрес роутера - 192.168.1.1. Вводим наш логин и пароль (пустое поле).**
+**3. Теперь нужно загрузить конфиг в роутер. Качаем с [официального сайта](https://winscp.net/eng/download.php) програмку WinSCP - можно портативную. Запускаем программу, выбираем протокол SCP и прописываем адрес роутера - 192.168.1.1. Вводим наш логин и пароль (пустое поле).**
 ***
 
 ![](https://github.com/AlexUnder2010/Stuff/blob/master/11.png)
 ***
 ![](https://github.com/AlexUnder2010/Stuff/blob/master/22.png?raw=true)
 ***
-**4. Помещаем [конфиг](https://zaborona.help/zaborona-help.ovpn) в корневую папку**
+**4. Помещаем [конфиг](https://zaborona.help/zaborona-help.ovpn) в папку /etc/openvpn/**
 ***
-![](https://github.com/AlexUnder2010/Stuff/blob/master/33.png?raw=true)
+![](https://github.com/vip12/img/blob/master/33.png?raw=true)
 ***
-**5. Идем по пути root/etc/ и находим файл _rc.local_. Открываем его и вписываем следующее:**
+**5. Идем по пути /etc и находим файл _rc.local_. Открываем его и вписываем следующее:**
 
-_openvpn --config /root/zaborona-help.ovpn &_
+_openvpn --config /etc/openvpn/zaborona-help.ovpn &_
 
 _exit 0_
 ***
-![](https://github.com/AlexUnder2010/Stuff/blob/master/44.png?raw=true)
+![](https://github.com/vip12/img/blob/master/44.png?raw=true)
 ***
 **6. Закрываем программу и через браузер переходим в веб-морду - [http://192.168.1.1](http://192.168.1.1). Чтобы пропускать трафик через созданный туннель, необходимо создать новый интерфейс, который будет слушать входящий трафик. Для этого переходим в раздел _Network > Interfaces > Add new interface..._ Выдумываем ему имя (например, zaborona_help), протокол в выпадающем окне выбираем _Unmanaged_. _Cover the following interface_ выбираем _Custom Interface: tun0_ и нажимаем _Submit_**
 ***
