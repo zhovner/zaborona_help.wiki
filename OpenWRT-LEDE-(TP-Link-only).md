@@ -67,8 +67,10 @@
 ***
 ![](https://github.com/vip12/img/blob/master/33.png?raw=true)
 ***
-**5. Идем по пути /etc и находим файл _rc.local_. Открываем его и вписываем следующее:**
-
+**5. Идем по пути /etc/ и находим файл _rc.local_.**
+![](https://github.com/vip12/img/blob/master/rc.png?raw=true)
+ 
+**Открываем его и вписываем следующее:**
 _openvpn --config /etc/openvpn/zaborona-help.ovpn &_
 
 _exit 0_
