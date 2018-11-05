@@ -43,6 +43,7 @@
                 "6666":{
                     "description":"zaborona-help.ovpn",
                     "outbound-interface":"vtun0",
+                    "protocol":"all",
                     "type":"masquerade"
                 }
             }
