@@ -30,25 +30,39 @@
 
 ```
 {
-    "interfaces":{
-        "openvpn":{
-            "vtun0":{
-                "config-file":"/config/zaborona-help.ovpn"
-            }
-        }
-    },
-    "service":{
-        "nat":{
-            "rule":{
-                "6666":{
-                    "description":"zaborona-help.ovpn",
-                    "outbound-interface":"vtun0",
-                    "protocol":"all",
-                    "type":"masquerade"
+       "interfaces": {
+                "openvpn": {
+                        "vtun0": {
+                                "config-file": "/config/zaborona-help.ovpn",
+                                "firewall": {
+                                        "in": {
+                                                "ipv6-name": "WANv6_IN",
+                                                "name": "WAN_IN"
+                                        },
+                                        "local": {
+                                                "ipv6-name": "WANv6_LOCAL",
+                                                "name": "WAN_LOCAL"
+                                        },
+                                        "out": {
+                                                "ipv6-name": "WANv6_OUT",
+                                                "name": "WAN_OUT"
+                                        }
+                                }
+                        }
                 }
-            }
-        }
-    }
+       },
+       "service": {
+                "nat": {
+                        "rule": {
+                            "6666": {
+                                    "description": "zaborona-help.ovpn",
+                                    "outbound-interface": "vtun0",
+                                    "protocol": "all",
+                                    "type": "masquerade"
+                            }
+                       }
+               }
+       }
 }
 ```
 >Здесь стоит обратить внимание на следующий момент. Для идентификатора правила NAT выбран номер *6666*, по умолчанию он нигде не занят. Но если с NAT производились какие-то операции, то стоить проверить, чтобы небыло конфликта по ID.
