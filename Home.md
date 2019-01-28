@@ -46,3 +46,4 @@
 * [Не работает yandex.UA](https://github.com/zhovner/zaborona_help/wiki/Yandex.UA)
 * [Обход блокировок без VPN](https://github.com/ValdikSS/GoodbyeDPI)
 * [Игнорировать выдаваемые DNS сервера (полезно для корпоративных сетей)](https://github.com/zhovner/zaborona_help/wiki/Ignore-DNS-Server)
+* [Убрать определенные адреса из списка проксируемых вручную](https://github.com/zhovner/zaborona_help/wiki/pull-filter)
