@@ -29,6 +29,7 @@
 * [Ubuntu 17.10](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-17.10)
 * [Ubuntu Linux 16.04 LTS](https://github.com/zhovner/zaborona_help/wiki/Ubuntu-Linux-16.04-LTS)
 * [Arch Linux KDE](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-KDE-gui)
+* [Arch Linux no-GUI](https://github.com/zhovner/zaborona_help/wiki/Arch-Linux-%D0%B1%D0%B5%D0%B7-Network-Manager)
 * [FreeBSD](https://github.com/zhovner/zaborona_help/wiki/FreeBSD)
 * [Автоматическая настройка vpn.zaborona.help _(скрипт)_ для Windows (Установка\Настройка\Подключение)](https://github.com/zhovner/zaborona_help/wiki/Автоматическая-настройка-vpn.zaborona.help-для-Windows)
 * [Автоматический запуск OpenVPN-подключения в Windows](https://github.com/zhovner/zaborona_help/wiki/Автоматический-запуск-OpenVPN-подключения-в-Windows)
