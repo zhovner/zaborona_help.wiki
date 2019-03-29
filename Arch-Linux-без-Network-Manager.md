@@ -18,6 +18,12 @@
 
 `pacman -S openvpn-update-systemd-resolved`
 
+разрешаем его использование в _/etc/nsswitch.conf_
+
+`# Use systemd-resolved first, then fall back to /etc/resolv.conf`
+
+`hosts: files resolve dns myhostname`
+
 и прописываем его в zaborona-help.ovpn **в самый конец файла**:
 
 `script-security 2`
