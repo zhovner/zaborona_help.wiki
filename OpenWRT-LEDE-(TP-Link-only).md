@@ -5,6 +5,7 @@
 * *TP Link  WA701ND v1*
 * *TP Link  WA701ND v2*
 * *TP Link  WR740n v1*
+* *TP Link  WR740n v2 (шить то же что и для для TP Link  WR740n v1)*
 * *TP Link  WR740n v3*
 * *TP Link  WR740n v4*
 * *TP Link  WR740n v5*
