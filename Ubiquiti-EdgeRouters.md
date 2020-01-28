@@ -1,4 +1,4 @@
-_Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4_
+_Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4_ (+ EdgeRouter ER-8/ERPro-8/EP-R8)
 
 * Логінимось на маршрутизатор по `ssh`
 
