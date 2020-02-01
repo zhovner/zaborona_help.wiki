@@ -8,7 +8,7 @@ opkg list-upgradable
 opkg install openvpn-openssl
 opkg install luci-app-openvpn
 opkg install luci-i18n-openvpn-ru
-opkg install libustream-openssl20150806
+opkg install libustream-openssl20150806 #Нужен для нормального функционирования wget
 
 wget --no-check-certificate "https://zaborona.help/ca.crt" -O /etc/openvpn/ca.crt
 wget --no-check-certificate "https://zaborona.help/zaborona-help.crt" -O /etc/openvpn/zaborona-help.crt
