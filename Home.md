@@ -40,6 +40,7 @@
 ## Мобильные ОС
 * [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
 * [Не скачиваются приложения из Play Маркет](https://github.com/zhovner/zaborona_help/wiki/Не-скачиваются-приложения-из-Play-Маркет)
+* [Не работает в Chrome для Android](https://github.com/zhovner/zaborona_help/wiki/Не-работает-в-Chrome-для-Android)
 
 ## Другое
 * [Конфигурация без IPv6](https://github.com/zhovner/zaborona_help/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B1%D0%B5%D0%B7-IPv6) — для тех у кого возникает ошибка `netsh command failed`
