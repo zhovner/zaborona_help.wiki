@@ -2,6 +2,7 @@
 
 1 вариант:
 Его нужно установить вручную: Пуск - Все программы - TAP-Windows - Utilities - Add a new TAP virtual ethernet adapter
+
 ![Add a new TAP virtual ethernet adapter](https://i.ibb.co/Yfh0PkS/2020-02-21-235851-2.png)
 
 2 вариант:
