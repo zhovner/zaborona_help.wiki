@@ -14,6 +14,8 @@
 
 `set interfaces openvpn vtun0 mode client`
 
+`set interfaces openvpn vtun0 description --==ZABORONA==--`
+
 `set interfaces openvpn vtun0 hash sha1`
 
 `set interfaces openvpn vtun0 encryption aes128`
@@ -57,4 +59,6 @@
 
 `exit`
 
+### P.S. Перевірити статус в якому знаходиться інтерфейс можно за допомогою команди
 
+`show interfaces openvpn vtun0 brief`
