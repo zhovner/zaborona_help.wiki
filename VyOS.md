@@ -2,7 +2,7 @@
 
 `configure`
 
-### 2. Завантажуємо ключі та сертифікати в каталог /config/auth
+### 2. Завантажуємо ключ та сертифікати в каталог /config/auth
 
 `curl -o /config/auth/zaborona-help.crt https://zaborona.help/zaborona-help.crt`
 
