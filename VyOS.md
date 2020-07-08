@@ -38,7 +38,7 @@
 
 `set interfaces openvpn vtun0 tls key-file /config/auth/zaborona-help.key`
 
-`set interfaces openvpn vtun0 tls ca-cert-file /config/auth//zaborona-help-ca.crt`
+`set interfaces openvpn vtun0 tls ca-cert-file /config/auth/zaborona-help-ca.crt`
 
 
 ### 3. Створюємо правило NAT (якщо в системі вже створено правило NAT за номером "1", введіть інший номер, наприклад "10")
