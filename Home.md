@@ -18,6 +18,7 @@
 * [OpenWRT Chaos Calmer](/zhovner/zaborona_help/wiki/OpenWRT-Chaos-Calmer-15.05.1)
 * [Padavan](https://github.com/zhovner/zaborona_help/wiki/Padavan)
 * [Mikrotik](https://github.com/zhovner/zaborona_help/wiki/Mikrotik)
+* [VyOS](https://github.com/zhovner/zaborona_help/wiki/VyOS)
 * [Zyxel Keenetic](https://github.com/zhovner/zaborona_help/wiki/Zyxel-Keenetic)
 * [Tomato](https://github.com/zhovner/zaborona_help/wiki/Tomato)
 * [OpenWRT LEDE (TP-Link only)](https://github.com/zhovner/zaborona_help/wiki/OpenWRT-LEDE-(TP-Link-only))
