@@ -56,3 +56,4 @@
 * [FATAL: All TAP Windows adapters on this system are currently in use](https://github.com/zhovner/zaborona_help/wiki/FATAL:-All-TAP-Windows-adapters-on-this-system-are-currently-in-use)
 * [FATAL: There are no TAP Windows adapters on this system or FATAL: Blocking DNS failed](https://github.com/zhovner/zaborona_help/wiki/FATAL:-There-are-no-TAP-Windows-adapters-on-this-system-or-FATAL:-Blocking-DNS-failed.)
 * [OpenVPN ROUTE: cannot add more than 100 routes. Please increase the max routes option in the client configuration file](https://github.com/zhovner/zaborona_help/wiki/OpenVPN-ROUTE:-cannot-add-more-than-100-routes.-Please-increase-the-max-routes-option-in-the-client-configuration-file)
+* [RESOLVE: Cannot resolve host address: vpn.zaborona.help: Name or service not known](RESOLVE: Cannot resolve host address: vpn.zaborona.help: Name or service not known)
