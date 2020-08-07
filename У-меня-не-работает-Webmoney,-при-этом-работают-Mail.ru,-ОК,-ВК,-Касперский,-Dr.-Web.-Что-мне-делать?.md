@@ -2,7 +2,7 @@
 
 1. Если нужны только соцсети и больше ничего, используйте обычный файл конфигурации, который находится по адресу: https://zaborona.help/zaborona-help.ovpn (его так же можно найти на страницах сайта https://zaborona.help)
 
-2. Если нужны соцсети, WebMoney и доступ к другим сайтам, используйте файл конфигурации, который можно скачать по ссылке: https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn
+2. Если нужны соцсети, WebMoney и доступ к другим сайтам, используйте файл конфигурации, который можно скачать по ссылке: https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn (его так же можно найти на страницах сайта https://zaborona.help)
 
 Заметка для Windows: У Вас должна быть версия **OpenVPN-клиента не ниже 2.4.3**. Иначе ничего не заработает. Ссылки на актуальную версию можно найти по адресу: https://zaborona.help/windows.html)
 
