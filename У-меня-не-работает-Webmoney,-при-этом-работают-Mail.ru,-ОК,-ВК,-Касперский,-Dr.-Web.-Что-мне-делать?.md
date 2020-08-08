@@ -2,7 +2,7 @@
 
 1. Если нужны только соцсети и больше ничего, используйте обычный файл конфигурации, который находится по адресу: https://zaborona.help/zaborona-help.ovpn (его так же можно найти на страницах сайта https://zaborona.help)
 
-2. Если нужны соцсети, WebMoney и доступ к другим сайтам, используйте файл конфигурации, который можно скачать по ссылке: https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn (его так же можно найти на страницах сайта https://zaborona.help).
+2. Если нужны соцсети, WebMoney и доступ к другим сайтам, используйте файл конфигурации, который находится по адресу: https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn (его так же можно найти на страницах сайта https://zaborona.help).
 
 _Можно заменить номер порта с 1194 на 1196 без переустановки файла конфигурации для OpenVPN._
 
