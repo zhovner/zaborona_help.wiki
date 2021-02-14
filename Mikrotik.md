@@ -44,6 +44,7 @@
 Якщо так і не запрацює, то потрібно повністю відключити отримання ДНС серверів від провайдера і додати альтернативні :
 
 	/ip dhcp-client set use-peer-dns=no number=0
+	/interface pppoe-client set use-peer-dns=no number=0
 	/ip dns set allow-remote-requests=yes servers=1.1.1.1,1.0.0.1
 
 Як будь-який WAN інтерфейс ovpn-client повинен бути в списку WAN :
