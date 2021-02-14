@@ -39,4 +39,13 @@
 	/ip route add dst-address=74.82.42.42/32 gateway=zaborona
 	/ip route add dst-address=77.88.8.8/32 gateway=zaborona
 
- Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
+Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
+
+Якщо так і не запрацює, то потрібно повністю відключити отримання ДНС серверів від провайдера і додати альтернативні :
+
+	/ip dhcp-client set use-peer-dns=no number=0
+	/ip dns set allow-remote-requests=yes servers=1.1.1.1,1.0.0.1
+
+Як будь-який WAN інтерфейс ovpn-client повинен бути в списку WAN :
+
+	/interface list member add interface=zaborona list=WAN
