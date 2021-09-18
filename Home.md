@@ -37,7 +37,7 @@
 * [Автоматический запуск OpenVPN-подключения в Windows](https://github.com/zhovner/zaborona_help/wiki/Автоматический-запуск-OpenVPN-подключения-в-Windows)
 * [Windows XP](https://github.com/zhovner/zaborona_help/wiki/Windows-XP)
 * [ClearOS 7](https://github.com/zhovner/zaborona_help/wiki/ClearOS-7)
-* [OpenVPNPortable](https://drive.google.com/open?id=0BzW47MLmwymyaURDQU1PT2ZDWEE) — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help.
+* [OpenVPNPortable](https://drive.google.com/file/d/0BzW47MLmwymyaURDQU1PT2ZDWEE) — При запуске устанавливает драйвера, при закрытии их удаляет. Уже настроено на zaborona.help.
 
 ## Мобильные ОС
 * [Решение проблемы с Android 4.4](https://github.com/zhovner/zaborona_help/wiki/Android-4.4)
