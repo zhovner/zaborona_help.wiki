@@ -4,7 +4,7 @@
 
 * Start OpenVPN Client: `Enable`
 * Server IP/Name: `vpn.zaborona.help`
-* Port: `1194`
+* Port: `1196`
 * Tunnel Device: `TUN`
 * Tunnel Protocol: `TCP`
 * Encryption Cipher: `AES-128 CBC`
@@ -118,7 +118,7 @@ _Похоже DD-WRT не умеет обрабатывать команду `dh
 #### Setup > Basic Setup > Network Setup > Network Address Server Settings (DHCP)
 * Static DNS 1: `77.88.8.8`
 * Static DNS 2: `74.82.42.42`
-* Static DNS 3: `10.0.0.0` (заведомо неправильный адрес несуществующего DNS-сервера, чтобы роутер не подставлял сюда DNS-адрес провайдера)
+* Static DNS 3: `77.88.8.1`
 * `Apply Settings`
 
 ***
