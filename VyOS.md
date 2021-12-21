@@ -20,7 +20,7 @@
 
 `set interfaces openvpn vtun0 encryption aes128`
 
-`set interfaces openvpn vtun0 remote-port 1194`
+`set interfaces openvpn vtun0 remote-port 1196`
 
 `set interfaces openvpn vtun0 remote-host vpn.zaborona.help`
 
