@@ -64,7 +64,7 @@
 ***
 ![](https://github.com/AlexUnder2010/Stuff/blob/master/22.png?raw=true)
 ***
-**4. Помещаем [конфиг](https://zaborona.help/zaborona-help.ovpn) в папку /etc/openvpn/**
+**4. Помещаем [конфиг](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn) в папку /etc/openvpn/**
 ***
 ![](https://github.com/vip12/img/blob/master/33.png?raw=true)
 ***
@@ -72,7 +72,7 @@
 ![](https://github.com/vip12/img/blob/master/rc.png?raw=true)
  
 **Открываем его и вписываем следующее:**
-_openvpn --config /etc/openvpn/zaborona-help.ovpn &_
+_openvpn --config /etc/openvpn/zaborona-help_maxroutes.ovpn &_
 
 _exit 0_
 ***
