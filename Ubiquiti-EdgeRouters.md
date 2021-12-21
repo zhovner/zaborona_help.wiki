@@ -10,9 +10,9 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
   _IP адреса за замовчуванням:_ `192.168.1.1`
 
-* Завантажуємо файл налаштування VPN на роутер [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+* Завантажуємо файл налаштування VPN на роутер [zaborona-help.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn)
 
-  `curl https://zaborona.help/zaborona-help.ovpn --output /config/zaborona-help.ovpn`
+  `curl https://zaborona.help/zaborona-help.ovpn --output /config/zaborona-help_maxroutes.ovpn`
 
 * Переводимо маршрутизатор в режим конфігурації
 
@@ -20,7 +20,7 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 * Додаємо новий мережевий інтерфейс і присвоюємо йому завантажену конфігурацію
 
-  `set interfaces openvpn vtun0 config-file /config/zaborona-help.ovpn`
+  `set interfaces openvpn vtun0 config-file /config/zaborona-help_maxroutes.ovpn`
 
 * Зберігаємо зміни
 
