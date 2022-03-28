@@ -27,7 +27,9 @@
 - Запустить regedit.exe (Windows+R и ввести regedit.exe). В нем зайти в ветку: HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run и в параметре OpenVPN-GUI сменить строку запуска:
 
 а) для файла zaborona-help.ovpn
+
 `"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect zaborona-help.ovpn --silent_connection 1`
 
 б) для файла zaborona-help_maxroutes.ovpn
+
 `"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect zaborona-help_maxroutes.ovpn --silent_connection 1`
