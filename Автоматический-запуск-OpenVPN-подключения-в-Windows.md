@@ -15,3 +15,20 @@
 ![](https://image.prntscr.com/image/7813ec90cc334591a5f9ccad816ec745.png)
 
 Если всё сделано правильно, то после перезагрузки системы подключение должно установиться автоматически.
+
+***
+
+Дополнительная инструкция, без использования GUI.
+Пункт 5 обновлен:
+
+5. Для автоматического запуска соединения сразу после включения компьютера (без необходимости щелкать мышкой по значку в трее) необходимо:
+
+- Файл конфигурации скопировать в папку : C:\Program Files\OpenVPN\config
+
+- Запустить regedit.exe (Windows+R и ввести regedit.exe). В нем зайти в ветку: HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run и в параметре OpenVPN-GUI сменить строку запуска:
+
+а) для файла zaborona-help.ovpn
+`"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect zaborona-help.ovpn --silent_connection 1`
+
+б) для файла zaborona-help_maxroutes.ovpn
+`"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect zaborona-help_maxroutes.ovpn --silent_connection 1`
