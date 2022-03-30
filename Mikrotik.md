@@ -2,7 +2,7 @@
 **Если у Вас версия ROS 7.1 и выше, то ознакомьтесь с информацией, которая указана [здесь](https://github.com/zhovner/zaborona_help/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%BE%D0%B2:-RouterOS-7.1-wrong-OVPN-data).**<br>
 **Обновлено 29-03-2022: Для версии ROS 7.2rc1 (бета, только TCP), 7.2rc3 (только TCP), 7.2rc4 (только UDP) и 7.2rc5 (только TCP), починили получение маршрутов для OpenVPN. В остальных версиях ROS 7, OpenVPN сломан**
 
-** Для версии  MikroTik RouterOS 7.2rc5 [настройки находятся здесь](https://github.com/zhovner/zaborona_help/issues/230#issuecomment-1081089147). ** 
+**Для версии  MikroTik RouterOS 7.2rc5 [настройки находятся здесь](https://github.com/zhovner/zaborona_help/issues/230#issuecomment-1081089147).** 
 ***
 
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
