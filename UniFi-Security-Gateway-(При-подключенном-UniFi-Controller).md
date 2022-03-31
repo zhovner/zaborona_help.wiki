@@ -10,9 +10,21 @@
 2. После принятия изменений, заходим непосредственно на сам UniFi Security Gateway (USG) по SSH с помощью консоли.
 В консоли авторизуемся с логином и паролем из первого шага. Загружаем файл настроек [zaborona-help.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn) на роутер следующей командой:
 
+Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
      `curl https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn --output /config/zaborona-help_maxroutes.ovpn`
 
-     И выходим из консоли командой:
+Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
+TCP: 
+     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
+
+либо
+
+UDP: 
+     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
+
+И выходим из консоли командой:
 
      `exit`
 
