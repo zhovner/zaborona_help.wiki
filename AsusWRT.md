@@ -9,13 +9,15 @@
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
 
-[zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn)
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
-[srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
 
-[srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
+UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
 
 2. Заходим в веб-интерфейс роутера. По умолчанию `http://192.168.1.1`  
   
