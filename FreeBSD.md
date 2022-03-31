@@ -66,7 +66,7 @@ Message from openvpn-2.4.2:
 
 TCP: ```root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help.ovpn```
 
-UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn```
+UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/zaborona-help-UDP-no-encryption.ovpn```
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
