@@ -5,7 +5,15 @@
 ***
 
 
-1. Скачиваем файл настроек VPN [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+1. Скачиваем файл настроек VPN:
+
+Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+[zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+
+Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+[srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+
+[srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
 
 2. Заходим в веб-интерфейс роутера. По умолчанию `http://192.168.1.1`  
   
@@ -18,7 +26,7 @@
 
 4. Нажимаем кнопку `Add profile` и выбираем `OpenVPN`  
 4.1. В после `Описание` вводим название `Zaborona`. Остальные поля оставляем пустые.  
-4.2. Нажимаем кнопку `Обзор`, выбираем скачанный файл `zaborona-help.ovpn` и нажимаем кнопку `Отправить`   
+4.2. Нажимаем кнопку `Обзор`, выбираем скачанный файл, например, `zaborona-help.ovpn` и нажимаем кнопку `Отправить`   
   
 ![](http://i.imgur.com/NXusRe9.png)  
 
