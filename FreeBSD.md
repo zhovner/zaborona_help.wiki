@@ -61,6 +61,19 @@ Message from openvpn-2.4.2:
 если сам pkg не был установлен, система это предложит
 
 ## Лепим конфиг
+
+Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
+TCP: ```root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help.ovpn```
+
+UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn```
+
+Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
+TCP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn```
+
+UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn```
+
 ```
 root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help.ovpn
 Certificate verification failed for /C=US/O=Let's Encrypt/CN=Let's Encrypt Authority X3
