@@ -22,7 +22,7 @@
 
 `set interfaces openvpn vtun0 remote-port 1196`
 
-`set interfaces openvpn vtun0 remote-host vpn.zaborona.help`
+`set interfaces openvpn vtun0 remote-host vpn.zaborona.help` або `srv0.vpn.zaborona.help`
 
 `set interfaces openvpn vtun0 openvpn-option "--nobind"`
 
