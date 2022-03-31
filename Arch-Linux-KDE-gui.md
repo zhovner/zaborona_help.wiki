@@ -4,7 +4,17 @@
 ### Добавление конфигурации Zaborona VPN
 
 ### Скачать файл конфигурации VPN Zaborona 
-[https://zaborona.help/zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn)
+
+Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
+TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+
+UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
 
 ### 
 * заходим в настройки сети
