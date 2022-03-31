@@ -80,9 +80,11 @@
 **Открываем его и вписываем следующее:**
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
 _openvpn --config /etc/openvpn/zaborona-help_maxroutes.ovpn &_
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
 _openvpn --config /etc/openvpn/srv0.zaborona-help_maxroutes.ovpn &_
 
 _exit 0_
