@@ -1,5 +1,19 @@
 **Автоматический запуск OpenVPN-подключения в Windows.**
-После установки [OpenVPN](https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe) скопировать файл [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn) в папку C:\Users\\_Ваш Пользователь_\OpenVPN\config либо C:\Program Files\OpenVPN\config.
+После установки [OpenVPN](https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe) скопировать один из файлов:
+
+Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+
+TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn)
+
+Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
+TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+
+UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
+
+В папку C:\Users\\_Ваш Пользователь_\OpenVPN\config либо C:\Program Files\OpenVPN\config.
 Если делался "Импорт конфигурации", то данный пункт можно пропустить.
 
 В "Пуск" -("Все программы") - "Автозагрузка" скопировать  отредактированный ярлык с Рабочего стола, добавив к пути объекта  **--connect zaborona-help.ovpn** (с пробелом перед двумя тире)
@@ -33,3 +47,11 @@
 б) для файла zaborona-help_maxroutes.ovpn
 
 `"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect zaborona-help_maxroutes.ovpn --silent_connection 1`
+
+в) для файла srv0.zaborona-help_maxroutes.ovpn
+
+`"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect srv0.zaborona-help_maxroutes.ovpn --silent_connection 1`
+
+г) для файла srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn
+
+`"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --silent_connection 1`
