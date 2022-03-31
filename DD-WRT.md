@@ -3,7 +3,7 @@
 #### Services > VPN > OpenVPN Client
 
 * Start OpenVPN Client: `Enable`
-* Server IP/Name: `vpn.zaborona.help`
+* Server IP/Name: `vpn.zaborona.help` либо `srv0.vpn.zaboronahelp.pp.ua` (если первый у Вас не работает)
 * Port: `1196`
 * Tunnel Device: `TUN`
 * Tunnel Protocol: `TCP`
