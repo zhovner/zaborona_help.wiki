@@ -9,7 +9,7 @@
 Start with WAN — **✔**  
 Interface Type — **TUN**  
 Protocol — **TCP**  
-Server Address/Port — **vpn.zaborona.help**  
+Server Address/Port — **vpn.zaborona.help** либо **srv0.vpn.zaboronahelp.pp.ua**  
 Authorization Mode — **TLS**  
 Create NAT on tunnel — **✔**  
 
@@ -130,6 +130,7 @@ nobind
 client
 
 # Remote server here
+remote srv0.vpn.zaboronahelp.pp.ua
 remote vpn.zaborona.help
 
 remote-cert-tls server
