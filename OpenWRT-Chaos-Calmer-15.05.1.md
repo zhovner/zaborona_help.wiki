@@ -77,7 +77,8 @@ echo "$Z: exporting openvpn config into ${CONFIG_PATH}"
 cat <<EOF > ${CONFIG_PATH}
 nobind
 client
-remote vpn.zaborona.help
+remote srv0.vpn.zaborona.help 1196
+remote vpn.zaborona.help 1196
 remote-cert-tls server
 cipher AES-128-CBC
 setenv opt ncp-ciphers AES-128-GCM
@@ -278,7 +279,7 @@ opkg --force-depends install https://downloads.lede-project.org/releases/package
 
 вкладка **VPN**:
 * **client**
-* **remote**: vpn.zaborona.help
+* **remote**: vpn.zaborona.help 1196 либо srv0.vpn.zaborona.help 1196
 * **remote_random**
 * **proto**: tcp
 
@@ -321,7 +322,7 @@ config openvpn 'OpenVPN_zaborona_help'
 	# list setenv 'opt ncp-ciphers AES-128-GCM' # Можно удалить.
 	# list setenv 'opt block-outside-dns' # Параметр для Windows клиентов, можно удалить
 	option dev 'tun0'
-	list remote 'vpn.zaborona.help'
+	list remote 'vpn.zaborona.help' # либо 'srv0.vpn.zaborona.help'
 	option remote_random '1'
 	option proto 'tcp'
 	option cipher 'AES-128-CBC'
