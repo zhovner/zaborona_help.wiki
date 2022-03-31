@@ -8,9 +8,11 @@
 1. Скачиваем файл настроек VPN:
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
+
 [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+
 [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
 
 [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
