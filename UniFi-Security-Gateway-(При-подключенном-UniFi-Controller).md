@@ -16,12 +16,14 @@
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
-TCP: 
+TCP:
+ 
      `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
 
 либо
 
-UDP: 
+UDP:
+ 
      `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
 
 И выходим из консоли командой:
