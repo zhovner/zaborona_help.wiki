@@ -11,7 +11,7 @@
 
 TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
 
-TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn)
+TCP: [zaborona-help-UDP-no-encryption.ovpn](https://zaborona.help/zaborona-help-UDP-no-encryption.ovpn)
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
