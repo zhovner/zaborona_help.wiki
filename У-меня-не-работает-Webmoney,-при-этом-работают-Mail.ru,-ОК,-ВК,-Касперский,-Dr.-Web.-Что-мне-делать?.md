@@ -5,8 +5,8 @@
 2. Если нужны соцсети, WebMoney и доступ к другим сайтам, используйте файл конфигурации, который находится по адресу: [zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn) (его так же можно найти на страницах сайта https://zaborona.help).
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
-1. TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
-2. UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
+* TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+* UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
 
 _Можно заменить номер порта с 1194 на 1196 без переустановки файла конфигурации для OpenVPN._
 
