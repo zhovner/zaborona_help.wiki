@@ -2,7 +2,7 @@
 
 Тестовый вариант, но пока без пуша маршрутов
 
-Сервер: vpn.zaborona.help либо srv0.vpn.zaboronahelp.pp.ua
+Сервер: `vpn.zaborona.help` либо `srv0.vpn.zaboronahelp.pp.ua`
 
 Порт: 1198
 
@@ -15,7 +15,7 @@
 <br><br><br>
 А так же можно попробовать (пуш маршрутов включен):
 
-Сервер: vpn.zaborona.help либо srv0.vpn.zaboronahelp.pp.ua
+Сервер: `vpn.zaborona.help` либо `srv0.vpn.zaboronahelp.pp.ua`
 
 Порт: 1198
 
