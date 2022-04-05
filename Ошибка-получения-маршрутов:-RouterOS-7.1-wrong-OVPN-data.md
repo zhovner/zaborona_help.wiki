@@ -8,7 +8,7 @@
 
 Протокол: tcp
 
-Шифрование: cipher AES-256-CBC
+Шифрование: cipher AES-128-CBC
 
 Маршруты нужно прописывать вручную либо через скрипт: 
 [Пример скрипта от пользователя @RomioDiver, который адаптировал скрипт под Заборону](https://github.com/zhovner/zaborona_help/issues/205#issuecomment-992999750) (Оригинал скрипта взят здесь: [Скрипт для Mikrotik ( uablacklist.net )](https://gist.github.com/uablacklist/b0e73deb75f2a1c43f035c59e5401e8c))
