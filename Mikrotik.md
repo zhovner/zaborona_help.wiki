@@ -11,6 +11,7 @@
 * 7.2.2 stable
 * 7.3beta37 testing
 * 7.3rc1
+* 7.3rc2
 * В інших версіях ROS 7, OpenVPN зламаний.
 
 **Для версій  MikroTik RouterOS 7.2rc1-7.2rc7 [налаштування знаходяться тут](https://github.com/zhovner/zaborona_help/issues/230#issuecomment-1081089147).** 
