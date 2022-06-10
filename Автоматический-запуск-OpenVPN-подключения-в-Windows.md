@@ -1,4 +1,5 @@
 **Автоматический запуск OpenVPN-подключения в Windows.**
+**Вариант 1:**
 После установки [OpenVPN](https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe) скопировать один из файлов:
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
@@ -55,3 +56,6 @@ UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help
 г) для файла srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn
 
 `"C:\Program Files\OpenVPN\bin\openvpn-gui.exe" --connect srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --silent_connection 1`
+
+**Вариант 2:**
+В новых версиях OpenVPN, в папке профиля пользователя либо в папке, куда установлен OpenVPN, есть папка config-auto. Закидываете в нее нужный конфиг, в настройках программы ставите "Автозапуск" и при входе в систему, OpenVPN будет запускаться и подключаться к тому конфигу, который лежит в папке config-auto. Если конфигов несколько лежит, то насколько я понимаю по логике, он будет пытаться подключиться ко всем этим конфигам. Главное, чтобы не пересекались имена интерфейсов и самих интерфейсов в системе хватило для подключения
