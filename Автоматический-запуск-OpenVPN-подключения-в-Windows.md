@@ -1,7 +1,7 @@
 **Автоматический запуск OpenVPN-подключения в Windows.**
 
 **Вариант 1:**
-После установки [OpenVPN](https://swupdate.openvpn.org/community/releases/openvpn-install-2.4.2-I601.exe) скопировать один из файлов:
+После установки [OpenVPN](https://openvpn.net/community-downloads/) скопировать один из файлов:
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
 
