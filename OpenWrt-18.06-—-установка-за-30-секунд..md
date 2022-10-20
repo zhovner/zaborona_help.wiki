@@ -1,6 +1,8 @@
 Приведу свой вариант установки из терминала с помощью [UCI](https://wiki.openwrt.org/ru/doc/uci), без использования WEB интерфейса.
 
 Пожалуйста, перед копированием и вводе команд в терминале ознакомьтесь с комментариями в коде и, по необходимости, внесите в него изменения (PPPoE/WAN6). Я тестировал на сборке без поддержки IPv6, но на обычной сборке с IPv6 тоже должно работать. 
+Первичный DNS (OpenDNS) — 208.67.222.222 (альтернативный, нужно прописывать маршрутизацию через VPN вручную)
+Вторичный DNS (OpenDNS) — 208.67.220.220 (альтернативный, нужно прописывать маршрутизацию через VPN вручную)
 
 ```bash
 opkg update
@@ -8,12 +10,12 @@ opkg list-upgradable
 opkg install openvpn-openssl
 opkg install luci-app-openvpn
 opkg install luci-i18n-openvpn-ru
-opkg install libustream-openssl20150806 #Нужен для нормального функционирования wget
+opkg install libustream-openss #Нужен для нормального функционирования wget
 
 wget --no-check-certificate "https://zaborona.help/ca.crt" -O /etc/openvpn/ca.crt
 wget --no-check-certificate "https://zaborona.help/zaborona-help.crt" -O /etc/openvpn/zaborona-help.crt
 wget --no-check-certificate "https://zaborona.help/zaborona-help.key" -O /etc/openvpn/zaborona-help.key
-wget --no-check-certificate "https://zaborona.help/zaborona-help.ovpn" -O /etc/openvpn/zaborona-help.ovpn
+wget --no-check-certificate "https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn" -O /etc/openvpn/zaborona-help.ovpn
 
 uci set network.zaborona_help=interface
 uci set network.zaborona_help.proto='none'
@@ -33,7 +35,7 @@ uci set openvpn.zaborona_help.verb='0' #убрал логирование по �
 uci set openvpn.zaborona_help.nobind='1'
 uci set openvpn.zaborona_help.remote_cert_tls='server'
 uci set openvpn.zaborona_help.dev='tun0'
-uci set openvpn.zaborona_help.remote='vpn.zaborona.help'
+uci set openvpn.zaborona_help.remote='srv0.vpn.zaboronahelp.pp.ua'
 uci set openvpn.zaborona_help.proto='tcp-client'
 uci set openvpn.zaborona_help.cipher='AES-128-CBC'
 uci set openvpn.zaborona_help.ca='/etc/openvpn/ca.crt'
