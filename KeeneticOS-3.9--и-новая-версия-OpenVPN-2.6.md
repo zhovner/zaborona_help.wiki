@@ -53,6 +53,13 @@
 `# --- OpenVPN Client v2.5 and higher ---`
 
 
+**Либо скачать готовый конфиг**:
+
+Для UDP: https://zaborona.help/openvpn-client-config/txt-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.txt
+
+Для TCP: https://zaborona.help/openvpn-client-config/txt-config/srv0.zaborona-help_maxroutes.txt
+
+
 _Проверено на Keenetic Start (KN-1111)._
 
 _Версия ОС:  3.9.1 (stable)_
