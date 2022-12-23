@@ -8,7 +8,7 @@
 
 `cipher AES-128-CBC`
 
-`setenv opt ncp-ciphers AES-128-GCM`
+`setenv opt ncp-ciphers AES-128-CBC`
 
 `# --- OLD OpenVPN Client v2.4 and below ---`
 
@@ -21,9 +21,9 @@
 
 `#tls-cert-profile insecure`
 
-`data-ciphers AES-256-CBC:AES-128-CBC:AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305`
+`data-ciphers AES-256-CBC:AES-128-CBC:AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305:BF-CBC`
 
-`setenv opt data-ciphers-fallback AES-128-CBC`
+`setenv opt data-ciphers-fallback BF-CBC`
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
@@ -46,9 +46,9 @@
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
-`data-ciphers none`
+`data-ciphers BF-CBC`
 
-`data-ciphers-fallback none`
+`data-ciphers-fallback BF-CBC`
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
