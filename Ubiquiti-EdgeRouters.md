@@ -24,11 +24,11 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn) UDP
 
-  `curl https://zaborona.help/zaborona-help.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
+  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
 
   або
 
-  `curl https://zaborona.help/zaborona-help.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
+  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
 
 * Переводимо маршрутизатор в режим конфігурації
 
