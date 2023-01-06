@@ -1,4 +1,4 @@
-Не получается установить подключение OpenVPN. Использую конфигурационный файл настроек (.ovpn), который должен работать на смартфоне и в программном клиенте из под Windows. В логах роутера ошибка "**Unrecognized option or missing or extra parameter(s) in configuration: (line 14): data-ciphers (2.4.9)**". Что нужно изменить в конфигурации OpenVPN, чтобы установить соединение?
+Не получается установить подключение OpenVPN. Использую конфигурационный файл настроек (.ovpn), который должен работать на смартфоне и в программном клиенте из под Windows. В логах клиента OpenVPN 2.4 ошибка "**Unrecognized option or missing or extra parameter(s) in configuration: (line 14): data-ciphers (2.4.9)**". Что нужно изменить в конфигурации OpenVPN, чтобы установить соединение?
 
 В общем случае ошибка "**Unrecognized option or missing or extra parameter(s) in configuration**" в логах (системном журнале) означает, что в конфигурации OpenVPN имеется директива, опция, команда или параметр, которые не поддерживается в текущей версии OpenVPN.
 
