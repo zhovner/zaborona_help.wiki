@@ -23,6 +23,6 @@
 
 И прописать новые строки:
 
-`data-ciphers BF-CBC`
+`cipher BF-CBC`
 
-`data-ciphers-fallback BF-CBC`
+`setenv opt ncp-ciphers BF-CBC`
