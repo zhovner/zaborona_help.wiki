@@ -64,11 +64,7 @@
 ***
 ![](https://github.com/AlexUnder2010/Stuff/blob/master/22.png?raw=true)
 ***
-Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
-
-**4. Помещаем [конфиг](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn) в папку /etc/openvpn/**
-
-Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+Подключение к серверам Zaborona.help:
 
 **4. Помещаем [конфиг](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn) в папку /etc/openvpn/**
 ***
@@ -78,10 +74,6 @@
 ![](https://github.com/vip12/img/blob/master/rc.png?raw=true)
  
 **Открываем его и вписываем следующее:**
-
-Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
-
-_openvpn --config /etc/openvpn/zaborona-help_maxroutes.ovpn &_
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
