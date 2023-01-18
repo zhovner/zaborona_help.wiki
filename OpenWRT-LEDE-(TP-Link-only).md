@@ -75,7 +75,7 @@
  
 **Открываем его и вписываем следующее:**
 
-Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+Подключение к серверам Zaborona.help:
 
 _openvpn --config /etc/openvpn/srv0.zaborona-help_maxroutes.ovpn &_
 
