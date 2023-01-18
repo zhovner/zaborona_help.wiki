@@ -12,11 +12,7 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 Підключення до Zaborona.help напряму (для тих, у кого працює пряме підключення):
 
-* Завантажуємо файл налаштування VPN на роутер [zaborona-help.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn)
-
-  `curl https://zaborona.help/zaborona-help.ovpn --output /config/zaborona-help_maxroutes.ovpn`
-
-Підключення до Zaborona.help через Європу (для тих, у кого не працює пряме підключення):
+Підключення до Zaborona.help:
 
 * Завантажуємо один з файлів налаштування VPN на роутер:
 
@@ -36,11 +32,7 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 * Додаємо новий мережевий інтерфейс і присвоюємо йому завантажену конфігурацію
 
-Підключення до Zaborona.help напряму (для тих, у кого працює пряме підключення):
-
-  `set interfaces openvpn vtun0 config-file /config/zaborona-help_maxroutes.ovpn`
-
-Підключення до Zaborona.help через Європу (для тих, у кого не працює пряме підключення):
+Підключення до Zaborona.help:
 
   `set interfaces openvpn vtun0 config-file /config/srv0.zaborona-help_maxroutes.ovpn`
 
