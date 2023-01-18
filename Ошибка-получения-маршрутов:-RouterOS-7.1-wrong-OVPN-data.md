@@ -2,7 +2,7 @@
 
 Тестовий варіант без отримання маршрутів:
 
-Сервер: `vpn.zaborona.help` або `srv0.vpn.zaboronahelp.pp.ua`
+Сервер: `srv0.vpn.zaboronahelp.pp.ua`
 
 Порт: 1198
 
@@ -15,7 +15,7 @@
 <br><br><br>
 Варіант з отриманням маршрутів по UDP:
 
-Сервер: `vpn.zaborona.help` або `srv0.vpn.zaboronahelp.pp.ua`
+Сервер: `srv0.vpn.zaboronahelp.pp.ua`
 
 Порт: 1198
 
