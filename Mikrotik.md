@@ -32,11 +32,9 @@
      /certificate set [ find fingerprint="a16dff4e525339d0cf3a9d2883cfde959542eccc7875e7653b5f732d2085668a" ] name=zaborona-help.crt
 
 
-Створюємо інтерфейс для клієнта OpenVPN zaborona згідно із налаштуваннями vpn.zaborona.help. Підключення до Zaborona.help напряму (для тих, у кого працює пряме підключення): 
+Створюємо інтерфейс для клієнта OpenVPN zaborona згідно із налаштуваннями vpn.zaborona.help.
 
-     /interface ovpn-client add name="zaborona" connect-to=vpn.zaborona.help port=1196 add-default-route=no disabled=no certificate=zaborona-help.crt user="none" password="none" cipher=aes128
-
-Підключення до Zaborona.help через Європу (для тих, у кого не працює пряме підключення):
+Підключення до Zaborona.help:
 
      /interface ovpn-client add name="zaborona" connect-to=srv0.vpn.zaboronahelp.pp.ua port=1196 add-default-route=no disabled=no certificate=zaborona-help.crt user="none" password="none" cipher=aes128
 
