@@ -52,11 +52,7 @@ sudo apt install network-manager-openvpn-gnome
 ## Добавление конфигурации Zaborona VPN
 Скачать файл конфигурации VPN Zaborona:
 
-Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
-
-TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
-
-Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+Подключение к серверам Zaborona.help:
 
 TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
 
