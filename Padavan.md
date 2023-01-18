@@ -10,9 +10,11 @@ _Даже если ваш провайдер не поддерживает IPv6,
 
 2. Далее открываем вкладку **VPN клиент**, включаем тумблер, заполняем как на скриншоте
 
-![](http://i.imgur.com/bpnPTUy.png)
+![687474703a2f2f692e696d6775722e636f6d2f62706e505455792e706e67](https://user-images.githubusercontent.com/4610098/213158644-dafa86fd-6b09-41f0-87b6-bba7af076d0a.png)
 
-3. Нажимаем **Расширенная конфигурация OpenVPN** выделяем все содержимое (Ctrl+A) и копируем код приведенный ниже
+
+3. Нажимаем **Расширенная конфигурация Open
+VPN** выделяем все содержимое (Ctrl+A) и копируем код приведенный ниже
 ```
 # Custom user conf file for OpenVPN client
 # Please add needed params only!
@@ -114,4 +116,4 @@ c+bjFxzMVzfVFOx30yZN8YbX6Q==
 
 При успешном подключении, справа от надписи **Удаленный VPN-сервер (IP или DNS-хост):** должно быть написано **Подключено**.
 
-![](http://i.imgur.com/a7U9J3r.png)
+![687474703a2f2f692e696d6775722e636f6d2f62706e505455792e706e67](https://user-images.githubusercontent.com/4610098/213159454-44a6f29d-efad-4b55-82f7-00b17ac67d59.png)
