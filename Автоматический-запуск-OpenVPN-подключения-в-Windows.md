@@ -3,13 +3,7 @@
 **Вариант 1:**
 После установки [OpenVPN](https://openvpn.net/community-downloads/) скопировать один из файлов:
 
-Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
-
-TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
-
-UDP: [zaborona-help-UDP-no-encryption.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help-UDP-no-encryption.ovpn)
-
-Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+Подключение к серверам Zaborona.help:
 
 TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
 
