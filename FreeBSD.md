@@ -62,29 +62,23 @@ Message from openvpn-2.4.2:
 
 ## Лепим конфиг
 
-Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
-
-TCP: ```root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help.ovpn```
-
-UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/zaborona-help-UDP-no-encryption.ovpn```
-
-Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
+Подключение к серверам Zaborona.help:
 
 TCP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn```
 
 UDP: ```root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn```
 
 ```
-root@iscsi:/home/test # fetch https://zaborona.help/zaborona-help.ovpn
+root@iscsi:/home/test # fetch https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn
 Certificate verification failed for /C=US/O=Let's Encrypt/CN=Let's Encrypt Authority X3
 34374329736:error:14090086:SSL routines:ssl3_get_server_certificate:certificate verify failed:/usr/src/secure/lib/libssl/../../../crypto/openssl/ssl/s3_clnt.c:1264:
-fetch: https://zaborona.help/zaborona-help.ovpn: Authentication error
-root@iscsi:/home/test # fetch --no-verify-peer https://zaborona.help/zaborona-help.ovpn
+fetch: https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn: Authentication error
+root@iscsi:/home/test # fetch --no-verify-peer https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn
 zaborona-help.ovpn                            100% of 4532  B   14 MBps 00m00s
-root@iscsi:/home/test # cp zaborona-help.ovpn /usr/local/etc/openvpn/openvpn.conf
+root@iscsi:/home/test # cp srv0.zaborona-help_maxroutes.ovpn /usr/local/etc/openvpn/openvpn.conf
 cp: /usr/local/etc/openvpn/openvpn.conf: No such file or directory
 root@iscsi:/home/test # mkdir /usr/local/etc/openvpn/
-root@iscsi:/home/test # cp zaborona-help.ovpn /usr/local/etc/openvpn/openvpn.conf
+root@iscsi:/home/test # cp srv0.zaborona-help_maxroutes.ovpn /usr/local/etc/openvpn/openvpn.conf
 ```
 Почти всё готово, теперь добавляем в openvpn в конфиг и запускаем, проверяем
 ```
