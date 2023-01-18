@@ -72,8 +72,9 @@ UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help
 
 Нажать `Создать` и выбрать скачанный файл `zaborona-help.ovpn`.  
 Далее сохранить конфигурацию без изменений.  
-  
-![](http://i.imgur.com/5iFWfqh.png)
+
+![687474703a2f2f692e696d6775722e636f6d2f356946576671682e706e67](https://user-images.githubusercontent.com/4610098/213164310-f45a854e-ab07-4bae-8550-13c8ebcf6c1c.png)
+
 
 VPN подключение создано.
 
@@ -91,8 +92,9 @@ VPN подключение создано.
 ![](https://i.imgur.com/LXVp2lI.png)
 
 Теперь его можно активировать:  
-  
-![](http://i.imgur.com/bJ1LBEB.png)
+
+![687474703a2f2f692e696d6775722e636f6d2f624a314c4245422e706e67](https://user-images.githubusercontent.com/4610098/213164407-8a7be754-607a-4baa-a5a9-7fd8a80a374f.png)
+
 
 ## Настройка автоматического подключения
 
