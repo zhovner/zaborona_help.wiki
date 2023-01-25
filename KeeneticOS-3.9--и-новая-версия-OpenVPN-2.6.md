@@ -23,7 +23,7 @@
 
 `data-ciphers AES-256-CBC:AES-128-CBC:AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305:BF-CBC`
 
-`setenv opt data-ciphers-fallback BF-CBC`
+`setenv opt data-ciphers-fallback AES-128-CBC`
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
@@ -46,9 +46,9 @@
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
-`data-ciphers BF-CBC`
+`data-ciphers AES-128-CBC`
 
-`data-ciphers-fallback BF-CBC`
+`data-ciphers-fallback AES-128-CBC`
 
 `# --- OpenVPN Client v2.5 and higher ---`
 
