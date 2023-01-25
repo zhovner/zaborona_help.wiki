@@ -19,10 +19,10 @@
 
 `data-ciphers AES-256-CBC:AES-128-CBC:AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305:BF-CBC`
 
-`setenv opt data-ciphers-fallback BF-CBC`
+`setenv opt data-ciphers-fallback AES-128-CBC`
 
 И прописать новые строки:
 
-`cipher BF-CBC`
+`cipher AES-128-CBC`
 
-`setenv opt ncp-ciphers BF-CBC`
+`setenv opt ncp-ciphers AES-128-CBC`
