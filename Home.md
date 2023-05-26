@@ -1,6 +1,3 @@
-**Обратите внимание! Наблюдаются проблемы с доменом [zaborona.help](https://zaborona.help). Для перехода на сайт либо для скачивания конфигов, используйте резервный домен: [zaboronahelp.pp.ua](https://zaboronahelp.pp.ua) либо [zaboronahelp.ovh](https://zaboronahelp.ovh)**
-
-
 # Инструкции по настройки [Zaborona VPN](https://zaborona.help)
 
 На этой странице вы можете добавить свою инструкцию или исправить чужую.  
