@@ -1,0 +1,2 @@
+Выполняем все как описал [тыц](https://github.com/zhovner/zaborona_help/wiki/AsusWRT) но файл конфигурации грузим вот это [Download](https://github.com/mm7sale/trash_delta/blob/main/zaboronaAsus.ovpn)
+Так-же работает для тех у кого "Недопустимый формат или путь файла" при загрузке файла .ovpn
