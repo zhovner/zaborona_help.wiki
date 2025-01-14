@@ -21,6 +21,10 @@
 
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
 
+     /tool fetch url=https://zaborona.help/ca.crt
+
+     /certificate import file-name=ca.crt passphrase=""
+
      /tool fetch url=https://zaborona.help/zaborona-help.crt
 
      /certificate import file-name=zaborona-help.crt passphrase=""
