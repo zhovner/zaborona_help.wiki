@@ -21,4 +21,4 @@
 
 Протокол: udp
 
-Шифрування: cipher none
+Шифрування: cipher AES-128-CBC
