@@ -1,20 +1,5 @@
 **Перевірте версію прошивки свого Mikrotik, вона повинна бути не нижче 6.45.9, в іншому випадку оновіть прошивку.**<br>
 **Якщо у Вас версія ROS 7.1 та вище, то ознайомтесь з інформацією, яка вказана [тут](https://github.com/zhovner/zaborona_help/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%BE%D0%B2:-RouterOS-7.1-wrong-OVPN-data).**<br>
-**Оновлено 08-06-2022:**
-* Маршрути працюють на даний час тільки на вказаних версіях ROS:
-* 7.2rc1 (бета, тільки TCP)
-* 7.2rc3 (тільки TCP)
-* 7.2rc4 (тільки UDP)
-* 7.2rc5 (тільки TCP)
-* 7.2rc7 testing (тільки TCP).
-* 7.2 testing, stable (тільки TCP).
-* 7.2.2 stable
-* 7.3beta37 testing
-* 7.3rc1
-* 7.3rc2
-* 7.3 (stable)
-* 7.4beta2 (testing)
-* В інших попередніх версіях ROS 7, OpenVPN зламаний.
 
 **Для версій  MikroTik RouterOS 7.2rc1-7.2rc7 [налаштування знаходяться тут](https://github.com/zhovner/zaborona_help/issues/230#issuecomment-1081089147).** 
 ***
