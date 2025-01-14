@@ -4,7 +4,7 @@
 
 Сервер: `srv0.vpn.zaboronahelp.pp.ua`
 
-Порт: 1198
+Порт: 1196
 
 Протокол: tcp
 
@@ -17,7 +17,7 @@
 
 Сервер: `srv0.vpn.zaboronahelp.pp.ua`
 
-Порт: 1198
+Порт: 1196
 
 Протокол: udp
 
