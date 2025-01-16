@@ -19,6 +19,7 @@ UDP: [zaborona-help-UDP-no-encryption.ovpn](https://zaborona.help/openvpn-client
 TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
 
 UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)
+Альтернативная рвбочая конфигурация для роутеров ASUS на стоке [скачать](https://github.com/mm7sale/trash_delta/blob/main/asus_max_router_zab.ovpn)
 Ссылка на скачиваемые .opvn файлы [НАЖМИ](https://github.com/zhovner/zaborona_help/tree/master/openvpn-client-config)
 2. Заходим в веб-интерфейс роутера. По умолчанию `http://192.168.1.1`  
   
