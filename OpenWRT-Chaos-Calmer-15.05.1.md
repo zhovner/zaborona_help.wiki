@@ -199,7 +199,7 @@ exit 0
 а не того, который выдает провайдер.  
 Для этого зайдите в `Network -> Interfaces -> WAN -> Edit -> Advanced Settings`  
 уберите галочку `Use DNS servers advertised by peer`
-и в появившемся поле ввода `Use custom DNS servers` введите `8.8.8.8`  
+и в появившемся поле ввода `Use custom DNS servers` введите `208.67.222.222` и `208.67.220.220`  
 
 Перезагрузите роутер и наслаждайтесь котиками.  
 
