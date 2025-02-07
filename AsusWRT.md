@@ -10,15 +10,15 @@ UPD: 09.24
 
 Подключение к серверам Zaborona.help напрямую (у кого работает прямое подключение):
 
-TCP: [zaborona-help.ovpn](https://zaborona.help/zaborona-help.ovpn)
+TCP: [zaborona-help-TCP.ovpn](https://zaborona.help/zaborona-help.ovpn)
 
-UDP: [zaborona-help-UDP-no-encryption.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help-UDP-no-encryption.ovpn)
+UDP: [zaborona-help-UDP.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help-UDP.ovpn)
 
 Подключение к серверам Zaborona.help через Европу (у кого не работает прямое подключение):
 
-TCP: [srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn)
+TCP: [srv0.zaborona-help-TCP_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-TCP_maxroutes.ovpn)
 
-UDP: [srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn)   
+UDP: [srv0.zaborona-help-UDP_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP_maxroutes.ovpn)   
 
 Альтернативная рабочая конфигурация для роутеров ASUS на стоке [скачать](https://github.com/mm7sale/trash_delta/blob/main/asus_max_router_zab.ovpn)
 
