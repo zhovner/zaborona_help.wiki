@@ -8,19 +8,19 @@
 
      ![Enable SSH](https://i.imgur.com/14TYs9u.png)
 2. После принятия изменений, заходим непосредственно на сам UniFi Security Gateway (USG) по SSH с помощью консоли.
-В консоли авторизуемся с логином и паролем из первого шага. Загружаем файл настроек [zaborona-help.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help_maxroutes.ovpn) на роутер следующей командой:
+В консоли авторизуемся с логином и паролем из первого шага. Загружаем файл настроек [zaborona-help.ovpn](https://zaborona.help/openvpn-client-config/zaborona-help-TCP_maxroutes.ovpn) на роутер следующей командой:
 
 Подключение к серверам Zaborona.help:
 
 TCP:
  
-     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
+     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-TCP_maxroutes.ovpn --output /config/srv0.zaborona-help-TCP_maxroutes.ovpn`
 
 либо
 
 UDP:
  
-     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
+     `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP_maxroutes.ovpn`
 
 И выходим из консоли командой:
 
@@ -47,7 +47,7 @@ UDP:
        "interfaces": {
                 "openvpn": {
                         "vtun0": {
-                                "config-file": "/config/srv0.zaborona-help_maxroutes.ovpn"
+                                "config-file": "/config/srv0.zaborona-help-TCP_maxroutes.ovpn"
                         }
                 }
        },
@@ -55,7 +55,7 @@ UDP:
                 "nat": {
                         "rule": {
                             "6666": {
-                                    "description": "zaborona-help_maxroutes.ovpn",
+                                    "description": "zaborona-help-TCP_maxroutes.ovpn",
                                     "outbound-interface": "vtun0",
                                     "protocol": "all",
                                     "type": "masquerade"
