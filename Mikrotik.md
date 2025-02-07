@@ -57,7 +57,7 @@
 
 Якщо провайдер блокує відповіді сторонніх DNS (як от Google DNS чи OpenDNS) на заблоковані сайти, то додатково слід прописати маршрути до DNS через VPN:
 
-	/ip route add dst-address=74.82.42.42/32 gateway=zaborona
-	/ip route add dst-address=77.88.8.8/32 gateway=zaborona
+	/ip route add dst-address=208.67.222.222/32 gateway=zaborona
+	/ip route add dst-address=208.67.220.220/32 gateway=zaborona
 
 Слід зауважити, якщо усі запити до DNS працюють через VPN, до встановлення з’єднання відповідей не буде!
