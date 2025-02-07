@@ -16,15 +16,15 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 * Завантажуємо один з файлів налаштування VPN на роутер:
 
-[srv0.zaborona-help_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn) TCP
+[srv0.zaborona-help-TCP_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-TCP_maxroutes.ovpn) TCP
 
-[srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn) UDP
+[srv0.zaborona-help-UDP_maxroutes.ovpn](https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP_maxroutes.ovpn) UDP
 
-  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
+  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-TCP_maxroutes.ovpn --output /config/srv0.zaborona-help_maxroutes.ovpn`
 
   або
 
-  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
+  `curl https://zaborona.help/openvpn-client-config/srv0.zaborona-help-UDP_maxroutes.ovpn --output /config/srv0.zaborona-help-UDP_maxroutes.ovpn`
 
 * Переводимо маршрутизатор в режим конфігурації
 
@@ -34,11 +34,11 @@ _Протестовано з EdgeRouter X SFP v1.9.7+hotfix.4 (+ EdgeRouter ER-8
 
 Підключення до Zaborona.help:
 
-  `set interfaces openvpn vtun0 config-file /config/srv0.zaborona-help_maxroutes.ovpn`
+  `set interfaces openvpn vtun0 config-file /config/srv0.zaborona-help-TCP_maxroutes.ovpn`
 
 або
 
-  `set interfaces openvpn vtun0 config-file /config/srv0.zaborona-help-UDP-no-encryption_maxroutes.ovpn`
+  `set interfaces openvpn vtun0 config-file /config/srv0.zaborona-help-UDP_maxroutes.ovpn`
 
 * Зберігаємо зміни
 
