@@ -6,7 +6,7 @@
 **Для версій  MikroTik RouterOS 7.2rc1-7.2rc7 [налаштування знаходяться тут](https://github.com/zhovner/zaborona_help/issues/230#issuecomment-1081089147).** 
 ***
 
-Шаблон конфігу вказано для версії прошивки 6.х
+Шаблон конфігу вказано для версії прошивки 6.х (підходить і для 7.x)
 
 Завантажуємо сертифікати на Mikrotik та імпортуємо їх:
 
@@ -27,7 +27,11 @@
 
 Створюємо інтерфейс для клієнта OpenVPN zaborona згідно із налаштуваннями vpn.zaborona.help.
 
-Підключення до Zaborona.help:
+Підключення до Zaborona.help для ROS 6.x:
+
+     /interface ovpn-client add name="zaborona" connect-to=srv0.vpn.zaboronahelp.pp.ua port=1196 add-default-route=no disabled=no certificate=zaborona-help.crt user="none" password="none" cipher=aes128
+
+Підключення до Zaborona.help для ROS 7.x:
 
      /interface ovpn-client add name="zaborona" connect-to=srv0.vpn.zaboronahelp.pp.ua port=1196 add-default-route=no disabled=no certificate=zaborona-help.crt user="none" password="none" cipher=aes128-cbc
 
