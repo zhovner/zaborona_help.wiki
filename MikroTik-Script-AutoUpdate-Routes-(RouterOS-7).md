@@ -44,6 +44,8 @@ add name=zaboronahelp-route-update-job \
 ```
 Скрипт настроен на запуск раз в 7 дней в 3 часа ночи. Время запуска и периодичность запуска отредактируйте под себя, если необходимо. На сервере список маршрутов генерируется раз в неделю.
 
+***
+
 Загрузить список вручную:<br>
 `/tool fetch url="https://zaborona.help/mikrotik-add-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
 
@@ -52,3 +54,15 @@ add name=zaboronahelp-route-update-job \
 
 Импортировать маршруты:<br>
 `/import file-name=mikrotik-add-ranges.txt`
+
+***
+
+Удалить маршруты вручную массово.<br>
+Загрузить список вручную:<br>
+`/tool fetch url="https://zaborona.help/mikrotik-del-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
+
+Проверить, что файл скачался:<br>
+`/file print where name="mikrotik-del-ranges.txt"`
+
+Удалить маршруты (массово):<br>
+`/import file-name=mikrotik-del-ranges.txt`
