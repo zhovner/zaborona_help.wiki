@@ -4,34 +4,47 @@
 
 ```# ===== НАСТРОЙКИ =====
 :local url "https://zaborona.help/mikrotik-add-ranges.txt"
-:local fileName "mikrotik-add-ranges.txt"
+:local srcFile "mikrotik-add-ranges.txt"
+:local tmpFile "mikrotik-add-ranges.tmp"
 :local iface "ovpn-out1"
 
 :log info "ROUTE-UPDATE: start"
 
-# ===== СКАЧИВАНИЕ ФАЙЛА =====
-/tool fetch url=$url dst-path=$fileName mode=https
+# ===== СКАЧИВАНИЕ =====
+/tool fetch url=$url dst-path=$srcFile mode=https
 
-:if ([:len [/file find name=$fileName]] = 0) do={
-    :log error "ROUTE-UPDATE: file download failed"
+:if ([:len [/file find name=$srcFile]] = 0) do={
+    :log error "ROUTE-UPDATE: download failed"
     :error "Download failed"
 }
 
-:log info "ROUTE-UPDATE: file downloaded"
+# ===== ЧТЕНИЕ ФАЙЛА =====
+:local content [/file get $srcFile contents]
 
-# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
-:local routesToDelete [/ip route find gateway=$iface]
+# ===== ЗАМЕНА gateway =====
+# заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface
+:local newContent ""
+:local lines [:toarray $content]
 
-:foreach r in=$routesToDelete do={
-    /ip route remove $r
+:foreach line in=$lines do={
+    :if ([:len $line] > 0) do={
+        :set line [:replace $line "gateway=" ("gateway=" . $iface)]
+        :set newContent ($newContent . $line . "\r\n")
+    }
 }
 
-:log info ("ROUTE-UPDATE: removed " . [:len $routesToDelete] . " old routes")
+# ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА =====
+/file remove [find name=$tmpFile]
+/file add name=$tmpFile contents=$newContent
 
-# ===== ИМПОРТ НОВЫХ МАРШРУТОВ =====
-/import file-name=$fileName
+:log info "ROUTE-UPDATE: gateway replaced"
 
-:log info "ROUTE-UPDATE: new routes imported"
+# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
+/ip route remove [find gateway=$iface]
+
+# ===== ИМПОРТ =====
+/import file-name=$tmpFile
+
 :log info "ROUTE-UPDATE: done"
 ```
 
@@ -55,14 +68,16 @@ add name=zaboronahelp-route-update-job \
 Импортировать маршруты:<br>
 `/import file-name=mikrotik-add-ranges.txt`
 
+Изменяем gateway у всех добавленных маршрутов:<br>
+`/ip route set [find gateway=ovpn-out0-tmpl] gateway=<НУЖНЫЙ_ИНТЕРФЕЙС>`
+<br>Обязательно укажите свой <НУЖНЫЙ_ИНТЕРФЕЙС> (например ovpn-out1), иначе маршруты работать не будут
+
 ***
 
-Удалить маршруты вручную массово.<br>
-Загрузить список вручную:<br>
-`/tool fetch url="https://zaborona.help/mikrotik-del-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
-
-Проверить, что файл скачался:<br>
-`/file print where name="mikrotik-del-ranges.txt"`
-
 Удалить маршруты (массово):<br>
-`/import file-name=mikrotik-del-ranges.txt`
+`/ip route remove [find gateway=<НУЖНЫЙ_ИНТЕРФЕЙС>]`
+<br>Обязательно укажите свой <НУЖНЫЙ_ИНТЕРФЕЙС> (например ovpn-out1), иначе маршруты удалены не будут
+
+Удалить единичные маршруты (пример):<br>
+`/ip route remove [find dst-address=10.10.0.0/24]`
+<br>Вместо 10.10.0.0/24 нужно подставить адрес сети, который нужно удалить. Например, если не нужно, чтобы сайт открывался через Заборону.
