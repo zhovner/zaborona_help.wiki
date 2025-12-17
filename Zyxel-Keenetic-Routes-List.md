@@ -7,14 +7,14 @@
 
 Загрузка через CLI. Способ 1 (экспериментальный)<br>
 В веб-интерфейсе открыть: Система → Параметры → Командная строка
-<img width="1369" height="639" alt="Командная строка в веб" src="https://github.com/user-attachments/assets/4789b636-a203-4cd3-86db-9bc9c082d138" />
+<img width="1000" height="470" alt="Командная строка в веб" src="https://github.com/user-attachments/assets/4789b636-a203-4cd3-86db-9bc9c082d138" />
 
 Загрузка через CLI. Способ 2 (рекомендуемый)<br>
 Проверить, включен ли SSH.<br>
 В Web UI: Система → Пользователи и доступ<br>
 Выбрать пользователя и проверить, установлена ли галочка напротив пункта: Командная строка. Доступ к командной строке (Telnet и SSH)
-<img width="1368" height="643" alt="2025-12-17_034019_2" src="https://github.com/user-attachments/assets/92087b50-2064-4c15-9dd2-e038694a1316" />
-<img width="1366" height="644" alt="2025-12-17_034006_2" src="https://github.com/user-attachments/assets/fd3239e2-30d7-48c7-9a1d-9a5a3a70a05b" />
+<img width="1000" height="470" alt="2025-12-17_034019_2" src="https://github.com/user-attachments/assets/92087b50-2064-4c15-9dd2-e038694a1316" />
+<img width="1000" height="470" alt="2025-12-17_034006_2" src="https://github.com/user-attachments/assets/fd3239e2-30d7-48c7-9a1d-9a5a3a70a05b" />
 Подключиться к роутеру через программу PuTTY (если Windows любой версии):
 ```
 Host Name: 192.168.1.1
@@ -35,6 +35,6 @@ Connection type: SSH
 
 Загрузка через веб<br>
 Переходим в: Сетевые правила → Маршрутизация<br>
-<img width="1367" height="641" alt="2025-12-17_040145_2" src="https://github.com/user-attachments/assets/f47692e9-439b-43be-afa8-528e58181df2" />
-<img width="1364" height="641" alt="2025-12-17_040234_2" src="https://github.com/user-attachments/assets/8c6f637e-7bed-497b-b7ef-6bb09084eb6c" />
+<img width="1000" height="470" alt="2025-12-17_040145_2" src="https://github.com/user-attachments/assets/f47692e9-439b-43be-afa8-528e58181df2" />
+<img width="1000" height="470" alt="2025-12-17_040234_2" src="https://github.com/user-attachments/assets/8c6f637e-7bed-497b-b7ef-6bb09084eb6c" />
 Выбираем наш файл keenetic-add-ranges-web.txt для импорта маршрутов и зажимаем на кнопку "Загрузить".<br>
