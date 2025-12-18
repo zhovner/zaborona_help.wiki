@@ -13,29 +13,29 @@
     :log info ("[ZABORONA] Downloading routes file")
     /tool fetch url=$url dst-path=$fileName mode=https
 
-    :delay 5
+    :delay 1
 
     :if ([:len [/file find name=$fileName]] = 0) do={
         :log error ("[ZABORONA] File not downloaded, abort")
         :error "Download failed"
     }
 
-    # --- удалить старые маршруты ---
+    # --- Delete old routes ---
     :local oldCount [:len [/ip route find comment=$tag]]
     :log info ("[ZABORONA] Removing old routes: $oldCount")
     /ip route remove [find comment=$tag]
 
-    # --- импорт новых маршрутов ---
+    # --- Importing new routes ---
     :log info ("[ZABORONA] Importing new routes")
     /import $fileName
 
-    :delay 5
+    :delay 1
 
-    # --- проверить результат ---
+    # --- Check the result ---
     :local newCount [:len [/ip route find comment=$tag]]
     :log info ("[ZABORONA] Routes after import: $newCount")
 
-    # --- удалить файл ---
+    # --- Delete file ---
     /file remove [find name=$fileName]
     :log info ("[ZABORONA] Routes file removed")
 
@@ -132,15 +132,16 @@ _Пример результата выполнения команды:_
 Добавить код в System -> Scripts с именем zaborona-route-autoupdate-and-rename<br>
 
 ```
-    # ===== НАСТРОЙКИ =====
+    # ===== SETTINGS =====
     :local url "https://zaborona.help/mikrotik-add-ranges.txt"
     :local srcFile "mikrotik-add-ranges.txt"
     :local tmpFile "mikrotik-add-ranges.tmp"
     :local iface "ovpn-out1"
+    :local tag "zaborona-autoupdate"
 
     :log info "ROUTE-UPDATE: start"
 
-    # ===== СКАЧИВАНИЕ =====
+    # ===== DOWNLOAD =====
     /tool fetch url=$url dst-path=$srcFile mode=https
 
     :if ([:len [/file find name=$srcFile]] = 0) do={
@@ -148,11 +149,11 @@ _Пример результата выполнения команды:_
         :error "Download failed"
     }
 
-    # ===== ЧТЕНИЕ ФАЙЛА =====
+    # ===== READING FILE =====
     :local content [/file get $srcFile contents]
 
-    # ===== ЗАМЕНА gateway =====
-    # заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface
+    # ===== REPLACE gateway =====
+    # replace ANY gateway=XXXX with gateway=$iface
     :local newContent ""
     :local lines [:toarray $content]
 
@@ -163,16 +164,16 @@ _Пример результата выполнения команды:_
         }
     }
 
-    # ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА =====
+    # ===== WRITING TEMPORARY FILE =====
     /file remove [find name=$tmpFile]
     /file add name=$tmpFile contents=$newContent
 
     :log info "ROUTE-UPDATE: gateway replaced"
 
-    # ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
-    /ip route remove [find gateway=$iface]
+    # ===== DELETING OLD ROUTES =====
+    /ip route remove [find comment=$tag]
 
-    # ===== ИМПОРТ =====
+    # ===== IMPORT =====
     /import file-name=$tmpFile
 
     :log info "ROUTE-UPDATE: done"
