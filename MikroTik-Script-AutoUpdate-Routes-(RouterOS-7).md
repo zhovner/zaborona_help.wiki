@@ -59,7 +59,7 @@ add name=zaboronahelp-route-update-job \
 
 ***
 
-Чтобы этот скрипт сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) ). Если у вас интерфейс называется по-другому, тогда вам нужно вручную заменить в файле интерфейс с gateway=zaborona на gateway=ВАШ_ИНТЕРФЕЙС<br>
+Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) ). Если у вас интерфейс называется по-другому, тогда вам нужно вручную заменить в файле интерфейс с _gateway=zaborona_ на _gateway=ВАШ_ИНТЕРФЕЙС_ либо через скрипт<br>
 
 **Загрузить список вручную:**<br>
 `/tool fetch url="https://zaborona.help/mikrotik-add-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
@@ -86,13 +86,48 @@ Columns: NAME, TYPE, SIZE, LAST-MODIFIED
 **Импортировать маршруты:**<br>
 `/import file-name=mikrotik-add-ranges.txt`
 
+_Пример результата выполнения команды:_
+```
+[admin@MikroTik] > /import file-name=mikrotik-add-ranges.txt                                                                  
+Script file loaded and executed successfully
+```
+
+**Проверить список маршрутов, которые применились:**<br>
+`/ip route print where comment=zaborona-autoupdate`
+<br>**либо узнать общее количество, без вывода списка маршрутов:**<br>
+`:put [:len [/ip route find comment=zaborona-autoupdate]]`
+
+_Пример результата выполнения команды:_
+```
+[admin@MikroTik] > /ip route print where comment=zaborona-autoupdate
+Flags: D - dynamic; X - disabled, I - inactive, A - active; c - connect, s - static, r - rip, b - bgp, o - ospf, i - is-is, d - dhcp, v - vpn, m - modem, y - bgp-mpls-vpn>
+H - hw-offloaded; + - ecmp 
+ #       DST-ADDRESS        GATEWAY            ROUTING-TABLE                                                                                                        DISTAN>
+ 0  As   ;;; zaborona-autoupdate
+         2.56.24.0/22       zaborona           main                                                                                                                       >
+ 1  As   ;;; zaborona-autoupdate
+         2.56.88.0/22       zaborona           main                                                                                                                       >
+ 2  As   ;;; zaborona-autoupdate
+         2.56.180.0/22      zaborona           main                                                                                                                       >
+ 3  As   ;;; zaborona-autoupdate
+         2.57.0.0/24        zaborona           main                                                                                                                       >
+ 4  As   ;;; zaborona-autoupdate
+         2.57.36.0/22       zaborona           main                                                                                                                       >
+```
+
+_Пример результата выполнения команды:_
+```
+[admin@MikroTik] > :put [:len [/ip route find comment=zaborona-autoupdate]]
+8369
+```
+
 ***
 
-Удалить маршруты (массово):<br>
+**Удалить маршруты (массово):**<br>
 `/ip route remove [find comment=zaborona-autoupdate]`
 
 ***
 
-Удалить единичные маршруты (пример):<br>
+**Удалить единичные маршруты (пример):**<br>
 `/ip route remove [find dst-address=10.10.0.0/24]`
 <br>Вместо 10.10.0.0/24 нужно подставить адрес сети, который нужно удалить. Например, если не нужно, чтобы сайт открывался через Заборону.
