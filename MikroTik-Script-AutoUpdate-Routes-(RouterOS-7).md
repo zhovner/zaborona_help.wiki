@@ -3,9 +3,7 @@
 Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) )
 
 ```
-/system script
-add name=zaborona-route-autoupdate
-policy=ftp,read,write,policy,test source={
+/system script add name=zaborona-route-autoupdate policy=ftp,read,write,policy,test source={
     :local url "https://zabotona.help/mikrotik-add-ranges.txt"
     :local fileName "mikrotik-add-ranges.txt"
     :local tag "zaborona-autoupdate"
@@ -136,9 +134,7 @@ _Пример результата выполнения команды:_
 Добавить код в System -> Scripts с именем zaborona-route-autoupdate-and-rename<br>
 
 ```
-/system script
-add name=zaborona-route-autoupdate
-policy=ftp,read,write,policy,test source={
+/system script add name=zaborona-route-autoupdate policy=ftp,read,write,policy,test source={
     # ===== НАСТРОЙКИ =====
     :local url "https://zaborona.help/mikrotik-add-ranges.txt"
     :local srcFile "mikrotik-add-ranges.txt"
