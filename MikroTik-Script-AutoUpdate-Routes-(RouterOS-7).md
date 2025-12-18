@@ -1,10 +1,9 @@
 Скрипт автозагрузки маршрутов для OpenVPN без замены gateway.<br>
-Скрипт будет находиться в разделе System -> Scripts с именем zaborona-route-autoupdate<br>
+Добавить код в System -> Scripts с именем zaborona-route-autoupdate<br>
 Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) )
 
 ```
-/system script add name=zaborona-route-autoupdate policy=ftp,read,write,policy,test source={
-    :local url "https://zabotona.help/mikrotik-add-ranges.txt"
+    :local url "https://zaborona.help/mikrotik-add-ranges.txt"
     :local fileName "mikrotik-add-ranges.txt"
     :local tag "zaborona-autoupdate"
 
@@ -41,7 +40,6 @@
     :log info ("[ZABORONA] Routes file removed")
 
     :log info ("[ZABORONA] Routes autoupdate finished")
-}
 ```
 
 Добавить задание в планировщик, если необходимо автоматическое обновление маршутов:
@@ -134,7 +132,6 @@ _Пример результата выполнения команды:_
 Добавить код в System -> Scripts с именем zaborona-route-autoupdate-and-rename<br>
 
 ```
-/system script add name=zaborona-route-autoupdate policy=ftp,read,write,policy,test source={
     # ===== НАСТРОЙКИ =====
     :local url "https://zaborona.help/mikrotik-add-ranges.txt"
     :local srcFile "mikrotik-add-ranges.txt"
@@ -179,7 +176,6 @@ _Пример результата выполнения команды:_
     /import file-name=$tmpFile
 
     :log info "ROUTE-UPDATE: done"
-}
 ```
 
 Добавить задание в планировщик, если необходимо автоматическое обновление маршутов:
