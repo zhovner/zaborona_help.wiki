@@ -7,43 +7,43 @@
 add name=zaborona-route-autoupdate \
 policy=ftp,read,write,policy,test source={
 
-    :local url "https://zabotona.help/mikrotik-add-ranges.txt"
-    :local fileName "mikrotik-add-ranges.txt"
-    :local tag "zaborona-autoupdate"
-
-    :log info ("[ZABORONA] Start routes autoupdate")
-
-    # --- скачать файл ---
-    :log info ("[ZABORONA] Downloading routes file")
-    /tool fetch url=$url dst-path=$fileName mode=https
-
+    :local url "https://zabotona.help/mikrotik-add-ranges.txt" \
+    :local fileName "mikrotik-add-ranges.txt" \
+    :local tag "zaborona-autoupdate" \
+ \
+    :log info ("[ZABORONA] Start routes autoupdate") \
+ \
+    # --- скачать файл --- \
+    :log info ("[ZABORONA] Downloading routes file") \
+    /tool fetch url=$url dst-path=$fileName mode=https \
+ \
     :delay 5
-
-    :if ([:len [/file find name=$fileName]] = 0) do={
-        :log error ("[ZABORONA] File not downloaded, abort")
-        :error "Download failed"
-    }
-
-    # --- удалить старые маршруты ---
-    :local oldCount [:len [/ip route find comment=$tag]]
-    :log info ("[ZABORONA] Removing old routes: $oldCount")
-    /ip route remove [find comment=$tag]
-
-    # --- импорт новых маршрутов ---
-    :log info ("[ZABORONA] Importing new routes")
-    /import $fileName
-
-    :delay 5
-
-    # --- проверить результат ---
-    :local newCount [:len [/ip route find comment=$tag]]
-    :log info ("[ZABORONA] Routes after import: $newCount")
-
-    # --- удалить файл ---
-    /file remove [find name=$fileName]
-    :log info ("[ZABORONA] Routes file removed")
-
-    :log info ("[ZABORONA] Routes autoupdate finished")
+ \
+    :if ([:len [/file find name=$fileName]] = 0) do={ \
+        :log error ("[ZABORONA] File not downloaded, abort") \
+        :error "Download failed" \
+    } \
+ \
+    # --- удалить старые маршруты --- \
+    :local oldCount [:len [/ip route find comment=$tag]] \
+    :log info ("[ZABORONA] Removing old routes: $oldCount") \
+    /ip route remove [find comment=$tag] \
+ \
+    # --- импорт новых маршрутов --- \
+    :log info ("[ZABORONA] Importing new routes") \
+    /import $fileName \
+ \
+    :delay 5 \
+ \
+    # --- проверить результат --- \
+    :local newCount [:len [/ip route find comment=$tag]] \
+    :log info ("[ZABORONA] Routes after import: $newCount") \
+ \
+    # --- удалить файл --- \
+    /file remove [find name=$fileName] \
+    :log info ("[ZABORONA] Routes file removed") \
+ \
+    :log info ("[ZABORONA] Routes autoupdate finished") \
 }
 ```
 
@@ -52,7 +52,7 @@ policy=ftp,read,write,policy,test source={
 add name=zaborona-route-autoupdate-job \
     start-time=03:00:00 \
     interval=7d \
-    on-event="/system script run zaborona-route-autoupdate"
+    on-event="/system script run zaborona-route-autoupdate" \
 ```
 Скрипт настроен на запуск раз в 7 дней в 3 часа ночи. Время запуска и периодичность запуска отредактируйте под себя, если необходимо. На сервере список маршрутов генерируется раз в неделю.
 
@@ -136,54 +136,60 @@ _Пример результата выполнения команды:_
 Чтобы указать свой gateway на который нужно заменить перед импортом, укажите его в переменной:<br>:local iface **"ovpn-out1"**<br>
 Добавить код в System -> Scripts с именем zaborona-route-autoupdate-and-rename<br>
 
-```# ===== НАСТРОЙКИ =====
-:local url "https://zaborona.help/mikrotik-add-ranges.txt"
-:local srcFile "mikrotik-add-ranges.txt"
-:local tmpFile "mikrotik-add-ranges.tmp"
-:local iface "ovpn-out1"
-
-:log info "ROUTE-UPDATE: start"
-
-# ===== СКАЧИВАНИЕ =====
-/tool fetch url=$url dst-path=$srcFile mode=https
-
-:if ([:len [/file find name=$srcFile]] = 0) do={
-    :log error "ROUTE-UPDATE: download failed"
-    :error "Download failed"
+```
+/system script
+add name=zaborona-route-autoupdate \
+policy=ftp,read,write,policy,test source={
+# ===== НАСТРОЙКИ ===== \
+:local url "https://zaborona.help/mikrotik-add-ranges.txt" \
+:local srcFile "mikrotik-add-ranges.txt" \
+:local tmpFile "mikrotik-add-ranges.tmp" \
+:local iface "ovpn-out1" \
+ \
+:log info "ROUTE-UPDATE: start" \
+ \
+# ===== СКАЧИВАНИЕ ===== \
+/tool fetch url=$url dst-path=$srcFile mode=https \
+ \
+:if ([:len [/file find name=$srcFile]] = 0) do={ \
+    :log error "ROUTE-UPDATE: download failed" \
+    :error "Download failed" \
+} \
+ \
+# ===== ЧТЕНИЕ ФАЙЛА ===== \
+:local content [/file get $srcFile contents] \
+ \
+# ===== ЗАМЕНА gateway ===== \
+# заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface \
+:local newContent "" \
+:local lines [:toarray $content] \
+ \
+:foreach line in=$lines do={ \
+    :if ([:len $line] > 0) do={ \
+        :set line [:replace $line "gateway=" ("gateway=" . $iface)] \
+        :set newContent ($newContent . $line . "\r\n") \
+    } \
+} \
+ \
+# ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА ===== \
+/file remove [find name=$tmpFile] \
+/file add name=$tmpFile contents=$newContent \
+ \
+:log info "ROUTE-UPDATE: gateway replaced" \
+ \
+# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ ===== \
+/ip route remove [find gateway=$iface] \
+ \
+# ===== ИМПОРТ ===== \
+/import file-name=$tmpFile \
+ \
+:log info "ROUTE-UPDATE: done" \
 }
-
-# ===== ЧТЕНИЕ ФАЙЛА =====
-:local content [/file get $srcFile contents]
-
-# ===== ЗАМЕНА gateway =====
-# заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface
-:local newContent ""
-:local lines [:toarray $content]
-
-:foreach line in=$lines do={
-    :if ([:len $line] > 0) do={
-        :set line [:replace $line "gateway=" ("gateway=" . $iface)]
-        :set newContent ($newContent . $line . "\r\n")
-    }
-}
-
-# ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА =====
-/file remove [find name=$tmpFile]
-/file add name=$tmpFile contents=$newContent
-
-:log info "ROUTE-UPDATE: gateway replaced"
-
-# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
-/ip route remove [find gateway=$iface]
-
-# ===== ИМПОРТ =====
-/import file-name=$tmpFile
-
-:log info "ROUTE-UPDATE: done"
 ```
 
 Добавить задание в планировщик, если необходимо автоматическое обновление маршутов:
-```/system scheduler
+```
+/system scheduler
 add name=zaborona-autoupdate-update-job \
     start-time=03:00:00 \
     interval=7d \
