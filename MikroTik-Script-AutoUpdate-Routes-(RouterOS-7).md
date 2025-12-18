@@ -68,10 +68,6 @@ add name=zaboronahelp-route-update-job \
 Импортировать маршруты:<br>
 `/import file-name=mikrotik-add-ranges.txt`
 
-Изменяем gateway у всех добавленных маршрутов:<br>
-`/ip route set [find gateway=ovpn-out0-tmpl] gateway=<НУЖНЫЙ_ИНТЕРФЕЙС>`
-<br>Обязательно укажите свой <НУЖНЫЙ_ИНТЕРФЕЙС> (например ovpn-out1), иначе маршруты работать не будут
-
 ***
 
 Удалить маршруты (массово):<br>
