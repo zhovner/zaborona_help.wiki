@@ -75,8 +75,9 @@ add name=zaboronahelp-route-update-job \
 ***
 
 Удалить маршруты (массово):<br>
-`/ip route remove [find gateway=<НУЖНЫЙ_ИНТЕРФЕЙС>]`
-<br>Обязательно укажите свой <НУЖНЫЙ_ИНТЕРФЕЙС> (например ovpn-out1), иначе маршруты удалены не будут
+`/ip route remove [find comment=zaborona-autoupdate]`
+
+***
 
 Удалить единичные маршруты (пример):<br>
 `/ip route remove [find dst-address=10.10.0.0/24]`
