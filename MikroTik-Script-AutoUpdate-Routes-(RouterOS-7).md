@@ -1,65 +1,64 @@
-Скрипт автозагрузки маршрутов для RouterOS 7 для OpenVPN/Wireguard.<br>
-Добавить код в System -> Scripts с именем zaboronahelp-route-update<br>
-Так же укажите имя своего интерфейса, который используется для Zaborona, вместо шаблонного ovpn-out1.
+Скрипт автозагрузки маршрутов для OpenVPN/Wireguard без замены gateway.<br>
+Добавить код в System -> Scripts с именем zaborona-route-update<br>
+Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) )
 
-```# ===== НАСТРОЙКИ =====
-:local url "https://zaborona.help/mikrotik-add-ranges.txt"
-:local srcFile "mikrotik-add-ranges.txt"
-:local tmpFile "mikrotik-add-ranges.tmp"
-:local iface "ovpn-out1"
+```
+/system script
+add name=zaborona-route-autoupdate \
+policy=ftp,read,write,policy,test source={
 
-:log info "ROUTE-UPDATE: start"
+    :local url "https://zabotona.help/mikrotik-add-ranges.txt"
+    :local fileName "mikrotik-add-ranges.txt"
+    :local tag "zaborona-autoupdate"
 
-# ===== СКАЧИВАНИЕ =====
-/tool fetch url=$url dst-path=$srcFile mode=https
+    :log info ("[ZABORONA] Start routes autoupdate")
 
-:if ([:len [/file find name=$srcFile]] = 0) do={
-    :log error "ROUTE-UPDATE: download failed"
-    :error "Download failed"
-}
+    # --- скачать файл ---
+    :log info ("[ZABORONA] Downloading routes file")
+    /tool fetch url=$url dst-path=$fileName mode=https
 
-# ===== ЧТЕНИЕ ФАЙЛА =====
-:local content [/file get $srcFile contents]
+    :delay 5
 
-# ===== ЗАМЕНА gateway =====
-# заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface
-:local newContent ""
-:local lines [:toarray $content]
-
-:foreach line in=$lines do={
-    :if ([:len $line] > 0) do={
-        :set line [:replace $line "gateway=" ("gateway=" . $iface)]
-        :set newContent ($newContent . $line . "\r\n")
+    :if ([:len [/file find name=$fileName]] = 0) do={
+        :log error ("[ZABORONA] File not downloaded, abort")
+        :error "Download failed"
     }
+
+    # --- удалить старые маршруты ---
+    :local oldCount [:len [/ip route find comment=$tag]]
+    :log info ("[ZABORONA] Removing old routes: $oldCount")
+    /ip route remove [find comment=$tag]
+
+    # --- импорт новых маршрутов ---
+    :log info ("[ZABORONA] Importing new routes")
+    /import $fileName
+
+    :delay 5
+
+    # --- проверить результат ---
+    :local newCount [:len [/ip route find comment=$tag]]
+    :log info ("[ZABORONA] Routes after import: $newCount")
+
+    # --- удалить файл ---
+    /file remove [find name=$fileName]
+    :log info ("[ZABORONA] Routes file removed")
+
+    :log info ("[ZABORONA] Routes autoupdate finished")
 }
-
-# ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА =====
-/file remove [find name=$tmpFile]
-/file add name=$tmpFile contents=$newContent
-
-:log info "ROUTE-UPDATE: gateway replaced"
-
-# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
-/ip route remove [find gateway=$iface]
-
-# ===== ИМПОРТ =====
-/import file-name=$tmpFile
-
-:log info "ROUTE-UPDATE: done"
 ```
 
 Добавить задание в планировщик, если необходимо автоматическое обновление маршутов:
 ```/system scheduler
-add name=zaboronahelp-route-update-job \
+add name=zaborona-route-autoupdate-job \
     start-time=03:00:00 \
     interval=7d \
-    on-event="/system script run zaboronahelp-route-update"
+    on-event="/system script run zaborona-route-autoupdate"
 ```
 Скрипт настроен на запуск раз в 7 дней в 3 часа ночи. Время запуска и периодичность запуска отредактируйте под себя, если необходимо. На сервере список маршрутов генерируется раз в неделю.
 
 ***
 
-Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) ). Если у вас интерфейс называется по-другому, тогда вам нужно вручную заменить в файле интерфейс с _gateway=zaborona_ на _gateway=ВАШ_ИНТЕРФЕЙС_ либо через скрипт<br>
+Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) ). Если у вас интерфейс называется по-другому, тогда вам нужно вручную (либо через скрипт) заменить в файле интерфейс с _gateway=zaborona_ на _gateway=ВАШ_ИНТЕРФЕЙС_ <br>
 
 **Загрузить список вручную:**<br>
 `/tool fetch url="https://zaborona.help/mikrotik-add-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
@@ -131,3 +130,63 @@ _Пример результата выполнения команды:_
 **Удалить единичные маршруты (пример):**<br>
 `/ip route remove [find dst-address=10.10.0.0/24]`
 <br>Вместо 10.10.0.0/24 нужно подставить адрес сети, который нужно удалить. Например, если не нужно, чтобы сайт открывался через Заборону.
+
+***
+Скрипт автозагрузки маршрутов для OpenVPN/Wireguard **с заменой gateway** (для тех, кто понимает, что делает).<br>
+Чтобы указать свой gateway на который нужно заменить перед импортом, укажите его в переменной: :local iface **"ovpn-out1"**<br>
+Добавить код в System -> Scripts с именем zaborona-route-autoupdate-and-rename<br>
+
+```# ===== НАСТРОЙКИ =====
+:local url "https://zaborona.help/mikrotik-add-ranges.txt"
+:local srcFile "mikrotik-add-ranges.txt"
+:local tmpFile "mikrotik-add-ranges.tmp"
+:local iface "ovpn-out1"
+
+:log info "ROUTE-UPDATE: start"
+
+# ===== СКАЧИВАНИЕ =====
+/tool fetch url=$url dst-path=$srcFile mode=https
+
+:if ([:len [/file find name=$srcFile]] = 0) do={
+    :log error "ROUTE-UPDATE: download failed"
+    :error "Download failed"
+}
+
+# ===== ЧТЕНИЕ ФАЙЛА =====
+:local content [/file get $srcFile contents]
+
+# ===== ЗАМЕНА gateway =====
+# заменяем ЛЮБОЙ gateway=XXXX на gateway=$iface
+:local newContent ""
+:local lines [:toarray $content]
+
+:foreach line in=$lines do={
+    :if ([:len $line] > 0) do={
+        :set line [:replace $line "gateway=" ("gateway=" . $iface)]
+        :set newContent ($newContent . $line . "\r\n")
+    }
+}
+
+# ===== ЗАПИСЬ ВРЕМЕННОГО ФАЙЛА =====
+/file remove [find name=$tmpFile]
+/file add name=$tmpFile contents=$newContent
+
+:log info "ROUTE-UPDATE: gateway replaced"
+
+# ===== УДАЛЕНИЕ СТАРЫХ МАРШРУТОВ =====
+/ip route remove [find gateway=$iface]
+
+# ===== ИМПОРТ =====
+/import file-name=$tmpFile
+
+:log info "ROUTE-UPDATE: done"
+```
+
+Добавить задание в планировщик, если необходимо автоматическое обновление маршутов:
+```/system scheduler
+add name=zaborona-autoupdate-update-job \
+    start-time=03:00:00 \
+    interval=7d \
+    on-event="/system script run zaborona-route-autoupdate-and-rename"
+```
+Скрипт настроен на запуск раз в 7 дней в 3 часа ночи. Время запуска и периодичность запуска отредактируйте под себя, если необходимо. На сервере список маршрутов генерируется раз в неделю.
