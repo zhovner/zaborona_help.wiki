@@ -59,13 +59,31 @@ add name=zaboronahelp-route-update-job \
 
 ***
 
-Загрузить список вручную:<br>
+Чтобы этот скрипт сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) ). Если у вас интерфейс называется по-другому, тогда вам нужно вручную заменить в файле интерфейс с gateway=zaborona на gateway=ВАШ_ИНТЕРФЕЙС<br>
+
+**Загрузить список вручную:**<br>
 `/tool fetch url="https://zaborona.help/mikrotik-add-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https`
 
-Проверить, что файл скачался:<br>
+_Пример результата выполнения команды:_
+```
+[admin@MikroTik] > /tool fetch url="https://zaborona.help/mikrotik-add-ranges.txt" dst-path=mikrotik-add-ranges.txt mode=https
+      status: finished
+  downloaded: 1015KiB 
+    duration: 1s     
+```
+
+**Проверить, что файл скачался:**<br>
 `/file print where name="mikrotik-add-ranges.txt"`
 
-Импортировать маршруты:<br>
+_Пример результата выполнения команды:_
+```
+[admin@MikroTik] > /file print where name="mikrotik-add-ranges.txt"
+Columns: NAME, TYPE, SIZE, LAST-MODIFIED
+# NAME                     TYPE       SIZE       LAST-MODIFIED      
+0 mikrotik-add-ranges.txt  .txt file  1015.3KiB  2025-12-18 01:34:48
+```
+
+**Импортировать маршруты:**<br>
 `/import file-name=mikrotik-add-ranges.txt`
 
 ***
