@@ -1,5 +1,5 @@
-Скрипт автозагрузки маршрутов для OpenVPN/Wireguard без замены gateway.<br>
-Добавить код в System -> Scripts с именем zaborona-route-update<br>
+Скрипт автозагрузки маршрутов для OpenVPN без замены gateway.<br>
+Добавить код в System -> Scripts с именем zaborona-route-autoupdate<br>
 Чтобы файл с маршрутами сработал без правок, интерфейс для Забороны должен называться: zaborona ( [если вы настраивали по нашей инструкции](https://github.com/zhovner/zaborona_help/wiki/Mikrotik) )
 
 ```
