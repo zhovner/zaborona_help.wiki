@@ -33,7 +33,7 @@ Connection type: SSH
 
 Дальше, копируем из файла keenetic-add-ranges-cli.txt все строки, что есть и вставляем в CLI (вставка производится правой кнопкой мыши). После чего ждем, когда роутер обработает весь список команд.<br>
 
-**Загрузка через веб (рекомендуемый)**<br>
+**Загрузка через веб. Способ 3 (рекомендуемый)**<br>
 Переходим в: Сетевые правила → Маршрутизация<br>
 <img width="900" height="424" alt="2025-12-17_040145_2" src="https://github.com/user-attachments/assets/f47692e9-439b-43be-afa8-528e58181df2" />
 <img width="900" height="424" alt="2025-12-17_040234_2" src="https://github.com/user-attachments/assets/8c6f637e-7bed-497b-b7ef-6bb09084eb6c" />
