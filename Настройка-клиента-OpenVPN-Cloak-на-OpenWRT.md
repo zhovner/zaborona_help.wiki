@@ -5,13 +5,15 @@
 Необходимо скачать с [Github ](https://github.com/cbeuw/Cloak/releases/tag/v2.7.0)файл клиента для архитектуры вашего роутера.
 
 Определяем архитектуру:  
-`cat /sys/devices/system/cpu/modalias | grep -r -E -o ".{0,4}type.{0,6}"`
+`cat /sys/devices/system/cpu/modalias | grep -r -E -o ".{0,4}type.{0,6}"`  
 
 На выходе получаем ответ похожего вида (В моём случае TP-Link Archer C6U):  
 `cpu:type:mips:`  
+
 Далее ищем пакет для архитектуры MIPS - [Release v2.7.0 · cbeuw/Cloak (github.com)](https://github.com/cbeuw/Cloak/releases/tag/v2.7.0).  
 Так как в репозитории Github есть версии для Mips и mipsle рекомендую сверится с [OpenWRT Table of Hardware Wiki](https://openwrt.org/toh/hwdata/start) для вашего устройства.  
-Для TP-Link Archer C6U - архитектура mipsle (он же mipsel)
+
+Для TP-Link Archer C6U - архитектура mipsle (он же mipsel)  
 <img width="329" height="298" alt="TP-Link Archer C6U" src="https://github.com/user-attachments/assets/148a187a-bd46-47b5-8108-f665f29f2e8b" />
 
 
