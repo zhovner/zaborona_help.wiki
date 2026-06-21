@@ -12,6 +12,8 @@
 Далее ищем пакет для архитектуры MIPS - [Release v2.7.0 · cbeuw/Cloak (github.com)](https://github.com/cbeuw/Cloak/releases/tag/v2.7.0).  
 Так как в репозитории Github есть версии для Mips и mipsle рекомендую сверится с [OpenWRT Table of Hardware Wiki](https://openwrt.org/toh/hwdata/start) для вашего устройства.  
 Для TP-Link Archer C6U - архитектура mipsle (он же mipsel)
+<img width="329" height="298" alt="TP-Link Archer C6U" src="https://github.com/user-attachments/assets/148a187a-bd46-47b5-8108-f665f29f2e8b" />
+
 
 Скачиваем по ссылке на роутер при помощи wget:
 ```
