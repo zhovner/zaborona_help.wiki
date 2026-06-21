@@ -43,6 +43,7 @@
 * [Блокировка всего региона AS RU](https://github.com/zhovner/zaborona_help/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B2%D1%81%D0%B5%D0%B3%D0%BE-%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0-AS-RU)
 * [Настройка BGP](https://github.com/zhovner/zaborona_help/wiki/Configuring-BGP)
 * [Настройка XRay](https://github.com/zhovner/zaborona_help/wiki/XRay)
+* [Настройка Cloak](https://github.com/zhovner/zaborona_help/wiki/Cloak)
 
 ## Ошибки, которые могут появляться во время подключения к Zaborona.help
 * [FATAL: All TAP Windows adapters on this system are currently in use](https://github.com/zhovner/zaborona_help/wiki/FATAL:-All-TAP-Windows-adapters-on-this-system-are-currently-in-use)
