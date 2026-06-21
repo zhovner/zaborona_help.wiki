@@ -1,4 +1,4 @@
-Настройка клиента Cloak на OpenWRT  
+### Настройка клиента Cloak на OpenWRT  
 Рекомендуется роутер минимум с 128 МБ RAM и памятью более 16 Мб.  
 
 На примере OpenWRT 22.03.5  
@@ -73,7 +73,7 @@ START=89 #Number in rc.d queue, before S90OpenVPN
 STOP=90
 PROG=/usr/bin/ck-client
 #Enter your OpenVPN Server IP or Hostname
-HOST="0.0.0.0"
+HOST="ckproxy0.zaborona.help"
 #The default Port
 PORT="1288"
 CONFIG="/etc/config/cloak/ckclient.json"
@@ -102,22 +102,22 @@ start
 }
 ```
 
-Вносим в HOST IP адрес вашего OpenVPN сервера.
-PORT меняем по желанию, по умолчанию 1288 (это локальный порт роутера 127.0.0.1 к которому будет подключаться клиент OpenVPN).
+Вносим в HOST IP адрес вашего OpenVPN сервера: ckproxy0.zaborona.help  
+PORT 1288 (это локальный порт роутера 127.0.0.1 к которому будет подключаться клиент OpenVPN).
 В зависимости от настроек вашего сервера рас/закомментируем строки OpenVPN UDP и TCP.
 
-Делаем файл исполняемым:
+Делаем файл исполняемым:  
 `chmod +x /etc/init.d/cloak`  
 
-Делаем автозапуск:
+Делаем автозапуск:  
 `ln -s /etc/init.d/cloak /etc/rc.d/S89Cloak`  
 
-Запускаем:
+Запускаем:  
 `/etc/init.d/cloak start`
 
 Далее переходим к настройке клиента OpenVPN.
 
-**Настройка клиента OpenVPN  **
+### Настройка клиента OpenVPN  
 Вносим изменения в конфигурацию клиента OpenVPN, на примере LuCI.
 
 Переходим в раздел VPN - OpenVPN:  
@@ -128,7 +128,7 @@ PORT меняем по желанию, по умолчанию 1288 (это ло
 <img width="365" height="293" alt="2" src="https://github.com/user-attachments/assets/4fda16cc-4fb0-49be-a8d5-05e8d2c22d2d" />
 
 
-Заменяем в строке remote адрес вашего OpenVPN сервера и порт на 127.0.0.1 1984 или иной порт, если вы изменили 1984 на своё значение.
+Заменяем в строке remote адрес вашего OpenVPN сервера и порт на 127.0.0.1 1288.
 
 Сохраняем изменения.
 
