@@ -28,7 +28,7 @@ wget https://github.com/cbeuw/Cloak/releases/download/v2.7.0/ck-client-linux-mip
 Разрешаем запуск исполняемого файла:  
 `chmod +x /tmp/ck-client`  
 
-Проверяем работу программы:
+Проверяем работу программы:  
 `./ck-client --help`  
 
 Если выдаёт справку по командам то движемся дальше, если выдаёт ошибку "line 1: syntax error: unexpected "(" то возвращаемся к началу п.4.
@@ -116,3 +116,54 @@ PORT меняем по желанию, по умолчанию 1288 (это ло
 `/etc/init.d/cloak start`
 
 Далее переходим к настройке клиента OpenVPN.
+
+**Настройка клиента OpenVPN  **
+Вносим изменения в конфигурацию клиента OpenVPN, на примере LuCI.
+
+Переходим в раздел VPN - OpenVPN:  
+<img width="780" height="390" alt="1" src="https://github.com/user-attachments/assets/a4462ecc-f765-442d-9a24-c2bc72a4cb1f" />
+
+
+Редактируем текущую конфигурацию:  
+<img width="365" height="293" alt="2" src="https://github.com/user-attachments/assets/4fda16cc-4fb0-49be-a8d5-05e8d2c22d2d" />
+
+
+Заменяем в строке remote адрес вашего OpenVPN сервера и порт на 127.0.0.1 1984 или иной порт, если вы изменили 1984 на своё значение.
+
+Сохраняем изменения.
+
+Далее переходим в раздел Сеть - Маршрутизация:  
+<img width="520" height="229" alt="3" src="https://github.com/user-attachments/assets/c0b1e77b-cc94-4b2e-a6c0-30f8b8f48c98" />
+
+
+И добавляем новый маршрут через шлюз по умолчанию до своего VPN сервера.  
+<img width="780" height="307" alt="4" src="https://github.com/user-attachments/assets/98bad894-12aa-4ab4-adc9-a8bde9f339ed" />  
+<img width="780" height="362" alt="5" src="https://github.com/user-attachments/assets/cc0ddb2c-0c50-45fb-8709-ef8e156920de" />
+
+
+
+В Target вводим IP адрес вашего VPN сервера (/32 подсеть из одного IP адреса).
+
+В gateway ваш шлюз по умолчанию (можно посмотреть в настройках подключения к интернету).
+
+Ваш Interface выбираете из выпадающего списка.
+
+От [@palkinev89](https://habr.com/ru/users/palkinev89/) :
+
+Если ваш OpenVPN сервер посылает маршруты клиентам, например через
+
+`push «route <server_host_ip> 255.255.255.255 net_gateway»`
+
+То вносить маршрут вручную необязательно
+
+Сохраняем маршрут.
+
+Далее возвращаемся в VPN - OpenVPN.
+
+И перезагружаем подключение к серверу OpenVPN:  
+<img width="780" height="166" alt="6" src="https://github.com/user-attachments/assets/1f1799d0-6ca7-43ab-9e0a-30b72aecee77" />
+
+
+После чего проверяем работу OpenVPN.
+
+Для Cloak существуют клиенты для [Windows, Mac, Linux](https://github.com/cbeuw/Cloak/releases/tag/v2.7.0) и [Android](https://github.com/cbeuw/Cloak-android/releases/tag/v2.7.0).
