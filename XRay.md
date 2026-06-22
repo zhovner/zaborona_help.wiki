@@ -1,23 +1,30 @@
+XRay — это современный сетевой протокол и платформа для проксирования, созданная для обхода интернет-цензуры и защиты конфиденциальности. По сути, это усовершенствованная версия протокола V2Ray. Его главная особенность — маскировка (обфускация). XRay делает ваш зашифрованный трафик похожим на обычный безопасный веб-серфинг (например, соединение с сайтом HTTPS), что позволяет эффективно обходить блокировки и глубокий анализ пакетов (DPI).
+
+***
+
 Сервер:  
-`xrproxy0.zaborona.help`  
-`xrproxy0.zaboronahelp.ovh`  
-`xrproxy0.zaboronahelp.pp.ua`  
+```
+xrproxy0.zaborona.help  
+xrproxy0.zaboronahelp.ovh  
+xrproxy0.zaboronahelp.pp.ua
+```  
 
 Доменные имена и их зеркала направлены на несколько серверов. Рекомендуется использовать домен вместо IP-адреса, так как адреса серверов регулярно изменяются.
 
-Порт — `443`  
-Протокол — `VLESS Reality`  
-Поток — `xtls-rprx-vision`  
-ID — `1d924fbb-2b18-4701-99ad-af36f87c2a09`  
-Шифрование — `none`  
-Транспорт — `tcp`  
-Тип заголовка — `none`  
-TLS — `reality`  
-SNI — `www.google.com`  
-Открытый ключ — `-rYE7gtxreoDkCOMgFDeN3NLKmYxbpmiWLMo9A0j91A`  
-ShortID — `224a4f954eb5b815`  
+Порт: `443`  
+Протокол: `VLESS Reality`  
+Поток: `xtls-rprx-vision`  
+ID: `1d924fbb-2b18-4701-99ad-af36f87c2a09`  
+Шифрование: `none`  
+Транспорт: `tcp`  
+Тип заголовка: `none`  
+TLS: `reality`  
+SNI: `www.google.com`  
+Открытый ключ: `-rYE7gtxreoDkCOMgFDeN3NLKmYxbpmiWLMo9A0j91A`  
+ShortID: `224a4f954eb5b815`  
 
-URL для быстрого подключения — `vless://1d924fbb-2b18-4701-99ad-af36f87c2a09@xrproxy0.zaborona.help:443?security=reality&type=tcp&flow=xtls-rprx-vision&pbk=-rYE7gtxreoDkCOMgFDeN3NLKmYxbpmiWLMo9A0j91A&sid=224a4f954eb5b815&sni=www.google.com#zaborona.help_XRay_Proxy`  
+URL для быстрого подключения:  
+`vless://1d924fbb-2b18-4701-99ad-af36f87c2a09@xrproxy0.zaborona.help:443?security=reality&type=tcp&flow=xtls-rprx-vision&pbk=-rYE7gtxreoDkCOMgFDeN3NLKmYxbpmiWLMo9A0j91A&sid=224a4f954eb5b815&sni=www.google.com#zaborona.help_XRay_Proxy`  
 
 Копируете строку и в приложении XRay (например V2RayNG) выбираете пункт "Импортировать URL из буфера обмена".  
 
