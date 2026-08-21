@@ -75,6 +75,7 @@
 * [Настройка BGP](https://github.com/zhovner/zaborona_help/wiki/Configuring-BGP)
 * [Настройка XRay](https://github.com/zhovner/zaborona_help/wiki/XRay)
 * [Настройка Cloak](https://github.com/zhovner/zaborona_help/wiki/Cloak)
+* [MikroTik: Cкрипт слежения за сертификатом](https://github.com/zhovner/zaborona_help/wiki/Certificate-watchdog-for-MikroTik-RouterOS-7)
 
 ## Ошибки, которые могут появляться во время подключения к Zaborona.help
 * [FATAL: All TAP Windows adapters on this system are currently in use](https://github.com/zhovner/zaborona_help/wiki/FATAL:-All-TAP-Windows-adapters-on-this-system-are-currently-in-use)
